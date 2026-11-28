@@ -32,6 +32,17 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(max-width:900px){.problem-grid{grid-template-columns:1fr}.journey-grid{grid-template-columns:1fr}.fourgrid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.pricing-grid{grid-template-columns:repeat(2,1fr)}.split,.programme-grid{grid-template-columns:1fr}.photo{min-height:300px}}
 @media(max-width:650px){.wrap{width:calc(100% - 30px)}.nav{min-height:66px}.navlinks{display:none}.hero{min-height:590px;background-position:58% center}.hero .wrap{padding:75px 0}.proofgrid{gap:8px}.proofgrid strong{font-size:1rem}.proofgrid span{font-size:.68rem}section{padding:59px 0}.principles,.fourgrid,.threegrid,.features,.steps,.fitgrid,.pricing-grid,.credibility{grid-template-columns:1fr}.tile{min-height:0}.programme-main{padding:24px}.coachphoto img{height:330px}}
 </style>
+<style id="site-footer-consistency">
+.site-footer{background:#05070d;color:#aab4c6;border-top:1px solid rgba(89,143,255,.22);padding:30px 20px;font-family:Inter,Arial,sans-serif;line-height:1.5}
+.site-footer-inner{width:min(1080px,100%);margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.site-footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px}
+.site-footer-nav a{color:#aab4c6;text-decoration:none;font-size:.84rem}
+.site-footer-nav a:hover{color:#f7f9ff}
+.site-footer-bottom{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center}
+.site-footer-bottom img{width:38px;height:38px;object-fit:contain}
+.site-footer-bottom p{margin:0;color:#8995a8;font-size:.8rem}
+@media(max-width:600px){.site-footer{padding:26px 18px}.site-footer-nav{gap:12px 16px}.site-footer-nav a{font-size:.8rem}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -135,5 +146,23 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <section class="final"><div class="wrap"><p class="eyebrow">Start where you are</p><h2>YOUR FITNESS. YOUR RESPONSIBILITY. <span class="accent">OUR GUIDANCE.</span></h2><p>You don't need another temporary resolution. You need a sensible starting point, a structured approach and the consistency to follow through.</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Book Your Discovery Call ↗</a></div></section>
 </main>
-<footer><div class="wrap footerrow"><span>© 2026 Calishred Fitness. All rights reserved.</span><nav class="footerlinks"><a href="/">Home</a><a href="/Blog%26R">Blogs</a><a href="/ofp">Online Fitness Coaching</a><a href="/recommended">Recommendations</a><a href="/About">About</a><a href="/contact">Contact</a><a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/privacy">Privacy</a><a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/terms">Terms</a><a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/refund">Refunds</a></nav></div></footer>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <nav class="site-footer-nav" aria-label="Footer navigation">
+      <a href="/">Home</a>
+      <a href="/Blog%26R">Blogs &amp; Resources</a>
+      <a href="/ofp">Online Fitness Program</a>
+      <a href="/recommended">Recommendations</a>
+      <a href="/About">About</a>
+      <a href="/contact">Contact Us</a>
+      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/privacy">Privacy Policy</a>
+      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/terms">Terms &amp; Conditions</a>
+      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/refund">Refund &amp; Cancellation</a>
+    </nav>
+    <div class="site-footer-bottom">
+      <img src="images/logo.png" alt="Calishred logo">
+      <p>© 2026 Calishred Fitness. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
 </body></html>

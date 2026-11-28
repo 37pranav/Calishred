@@ -142,6 +142,17 @@
       }
     }
   </style>
+<style id="site-footer-consistency">
+.site-footer{background:#05070d;color:#aab4c6;border-top:1px solid rgba(89,143,255,.22);padding:30px 20px;font-family:Inter,Arial,sans-serif;line-height:1.5}
+.site-footer-inner{width:min(1080px,100%);margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.site-footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px}
+.site-footer-nav a{color:#aab4c6;text-decoration:none;font-size:.84rem}
+.site-footer-nav a:hover{color:#f7f9ff}
+.site-footer-bottom{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center}
+.site-footer-bottom img{width:38px;height:38px;object-fit:contain}
+.site-footer-bottom p{margin:0;color:#8995a8;font-size:.8rem}
+@media(max-width:600px){.site-footer{padding:26px 18px}.site-footer-nav{gap:12px 16px}.site-footer-nav a{font-size:.8rem}}
+</style>
 </head>
 <body>
   <header>
@@ -178,25 +189,24 @@
       </div>
     </section>
   </div>
-  <footer>
-    <div class="container footer-container">
-      <hr class="footer-divider" />
-      <nav>
-        <a class="footer-links" href="/index">Home</a>
-        <a class="footer-links" href="/Blog&R">Blogs</a>
-        <a class="footer-links" href="/ofp">Online Fitness Program</a>
-        <a class="footer-links" href="/recommended">Recommendations</a>
-        <a class="footer-links" href="/About">About</a>
-        <a class="footer-links" href="/contact">Contact Us</a>
-        <a class="footer-links" href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/privacy">Privacy Policy</a>
-        <a class="footer-links" href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/terms">Terms & Conditions</a>
-        <a class="footer-links" href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/refund">Refund & Cancellation</a>
-      </nav>
-      <div class="footer-logo-text">
-        <img src="images/logo.png" alt="Calishred logo" width="150">
-        <p>© 2025 Calishred Fitness. All rights reserved.</p>
-      </div>
+  <footer class="site-footer">
+  <div class="site-footer-inner">
+    <nav class="site-footer-nav" aria-label="Footer navigation">
+      <a href="/">Home</a>
+      <a href="/Blog%26R">Blogs &amp; Resources</a>
+      <a href="/ofp">Online Fitness Program</a>
+      <a href="/recommended">Recommendations</a>
+      <a href="/About">About</a>
+      <a href="/contact">Contact Us</a>
+      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/privacy">Privacy Policy</a>
+      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/terms">Terms &amp; Conditions</a>
+      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/refund">Refund &amp; Cancellation</a>
+    </nav>
+    <div class="site-footer-bottom">
+      <img src="images/logo.png" alt="Calishred logo">
+      <p>© 2026 Calishred Fitness. All rights reserved.</p>
     </div>
-  </footer>
+  </div>
+</footer>
 </body>
 </html>
