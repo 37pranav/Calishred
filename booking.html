@@ -1,212 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Book Your Calishred Plan</title>
-  <link rel="icon" href="images/title-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="css/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Coda+Caption:wght@800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body {
-      font-family: 'Oswald', sans-serif;
-      background: #ffffff;
-      color: #000;
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      background: #ffffff;
-      z-index: 999;
-      padding: 8px 0;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-    }
-    header .container {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-    }
-    .container {
-      max-width: 1200px;
-      margin: auto;
-      padding: 20px;
-    }
-    .section {
-      margin-top: 60px;
-    }
-    .booking-box {
-      background: #ffffff;
-      border: 2px solid #2E3192;
-      border-radius: 16px;
-      padding: 36px;
-      margin: 32px 0;
-      box-shadow: 0 6px 16px rgba(0,0,0,0.04);
-      transition: transform 0.2s ease;
-      text-align: center;
-    }
-    .booking-box:hover {
-      transform: translateY(-4px);
-    }
-    .booking-box img {
-      max-width: 80px;
-      margin-bottom: 16px;
-    }
-    h1, h2, h3, h4 {
-      font-family: 'Coda Caption', sans-serif;
-      margin-top: 0;
-    }
-    h1 {
-      font-size: 30px;
-      text-align: center;
-      margin-bottom: 16px;
-    }
-    p {
-      font-size: 16px;
-    }
-    ul {
-      padding-left: 0;
-      list-style: none;
-      font-size: 16px;
-    }
-    ul li {
-      margin: 10px 0;
-    }
-    a.cta-button {
-      display: inline-block;
-      background-color: #2E3192;
-      color: #fff;
-      padding: 14px 28px;
-      font-size: 16px;
-      border-radius: 8px;
-      margin: 12px 8px 0 0;
-      text-decoration: none;
-      font-weight: bold;
-      transition: background 0.3s ease;
-    }
-    a.cta-button.secondary {
-      background-color: #fff;
-      color: #2E3192;
-      border: 1px solid #2E3192;
-    }
-    a.cta-button:hover {
-      background-color: #1e2179;
-    }
-    .footer-container {
-      padding: 40px 20px;
-      text-align: center;
-      font-size: 14px;
-      background: #f5f5f5;
-      margin-top: 60px;
-    }
-    .footer-links {
-      margin: 0 10px;
-      color: #2E3192;
-      text-decoration: none;
-    }
-    .footer-divider {
-      margin: 20px 0;
-      border-top: 1px solid #ccc;
-    }
-    .footer-logo-text img {
-      margin-top: 10px;
-    }
-    .theme-section {
-      padding: 60px 20px;
-      border-radius: 16px;
-      margin-bottom: 60px;
-    }
-    .theme-light { background: #f9f9f9; }
-    .theme-white { background: #ffffff; }
-    .theme-blue { background: #E6EBFA; }
-    @media (max-width: 600px) {
-      .cta-button {
-        display: block;
-        width: 100%;
-        margin: 12px 0;
-      }
-      h1 {
-        font-size: 22px;
-      }
-      .booking-box {
-        padding: 24px;
-      }
-      p, ul li {
-        font-size: 15px;
-      }
-    }
-  </style>
-<style id="site-footer-consistency">
-.site-footer{background:#05070d;color:#aab4c6;border-top:1px solid rgba(89,143,255,.22);padding:30px 20px;font-family:Inter,Arial,sans-serif;line-height:1.5}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Book a personalised fitness plan or a one-to-one online coaching session with Calishred Fitness.">
+<meta name="theme-color" content="#05070d">
+<title>Book a Plan or Session | Calishred</title>
+<link rel="icon" href="images/title-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070d;--panel:#0c1220;--panel2:#101a2d;--blue:#176bff;--bright:#3985ff;--white:#f7f9ff;--muted:#aab4c6;--line:rgba(89,143,255,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--white);font:16px/1.65 Inter,Arial,sans-serif}
+a{color:inherit}
+.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(5,7,13,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font:600 1.35rem Oswald,sans-serif;letter-spacing:.1em}
+.brand img{width:42px;height:42px;object-fit:contain}
+.navlinks{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.navlinks a{color:var(--muted);font-size:.82rem;text-decoration:none}
+.navlinks a:hover{color:var(--white)}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border-radius:5px;background:var(--blue);color:#fff;text-decoration:none;font-size:.87rem;font-weight:700;transition:background .2s,transform .2s}
+.cta:hover{background:var(--bright);transform:translateY(-1px)}
+.hero{padding:88px 0 76px;background:radial-gradient(ellipse at 82% 12%,rgba(23,107,255,.24),transparent 42%),linear-gradient(145deg,#0c1424,#05070d 75%);border-bottom:1px solid var(--line)}
+.eyebrow{color:#83b2ff;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:15px}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;line-height:1.12}
+h1{font-size:clamp(2.8rem,6vw,5rem);max-width:850px;margin-bottom:18px}
+.accent{color:var(--bright)}
+.lead{max-width:690px;color:#c4cede;font-size:1.08rem}
+main section{padding:72px 0}
+.section-head{max-width:760px;margin-bottom:32px}
+.section-head h2{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:12px}
+.section-head p{color:var(--muted)}
+.offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.offer{display:flex;flex-direction:column;padding:32px;background:linear-gradient(155deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:10px;min-height:430px}
+.offer-icon{width:64px;height:64px;object-fit:contain;margin-bottom:24px}
+.offer h3{font-size:1.75rem;margin-bottom:14px}
+.offer-copy{color:var(--muted);margin-bottom:22px}
+.price-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.price{font:600 2.2rem Oswald,sans-serif;color:var(--white)}
+.price-label{font-size:.84rem;color:#8db9ff;font-weight:700}
+.includes{list-style:none;margin:0 0 25px;color:#d1d9e7}
+.includes li{position:relative;padding:8px 0 8px 25px;border-bottom:1px solid rgba(89,143,255,.12);font-size:.92rem}
+.includes li:before{content:"✓";position:absolute;left:0;color:#78aaff;font-weight:800}
+.offer .cta{margin-top:auto;width:100%}
+.note{margin-top:22px;padding:17px 20px;border:1px solid var(--line);border-radius:7px;background:rgba(12,18,32,.7);color:var(--muted);font-size:.88rem}
+.process{background:#080d17;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.process-card{padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.number{font:600 1.8rem Oswald,sans-serif;color:var(--bright);margin-bottom:12px}
+.process-card h3{font-size:1.25rem;margin-bottom:9px}
+.process-card p{color:var(--muted);font-size:.9rem}
+.closing{text-align:center;padding:58px 20px 70px}
+.closing h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:12px}
+.closing p{max-width:650px;color:var(--muted);margin:0 auto 22px}
+footer{padding:30px 20px;background:#05070d;border-top:1px solid var(--line);color:var(--muted)}
 .site-footer-inner{width:min(1080px,100%);margin:0 auto;display:flex;flex-direction:column;gap:20px}
 .site-footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px}
-.site-footer-nav a{color:#aab4c6;text-decoration:none;font-size:.84rem}
-.site-footer-nav a:hover{color:#f7f9ff}
+.site-footer-nav a{color:var(--muted);text-decoration:none;font-size:.84rem}
+.site-footer-nav a:hover{color:var(--white)}
 .site-footer-bottom{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center}
 .site-footer-bottom img{width:38px;height:38px;object-fit:contain}
 .site-footer-bottom p{margin:0;color:#8995a8;font-size:.8rem}
-@media(max-width:600px){.site-footer{padding:26px 18px}.site-footer-nav{gap:12px 16px}.site-footer-nav a{font-size:.8rem}}
+@media(max-width:900px){.nav{padding:12px 0;flex-wrap:wrap}.navlinks{order:3;width:100%;gap:10px 16px}.offer-grid{grid-template-columns:1fr}.offer{min-height:0}.process-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{width:calc(100% - 30px)}.hero{padding:68px 0 60px}main section{padding:55px 0}.offer{padding:24px}.site-footer{padding:26px 18px}.site-footer-nav{gap:12px 16px}.site-footer-nav a{font-size:.8rem}.cta{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <div class="logo">
-        <a href="/"><img src="images/logo.png" alt="Calishred Logo" width="100"></a>
-      </div>
-    </div>
-  </header>
-  <div class="container">
-    <section class="section theme-section theme-light">
-      <div class="booking-box">
-        <img src="images/Strategy.webp" alt="Strategy Icon">
-        <h1>Custom Plan + Consultation Call <span style="color:#2E3192">₹499 / ₹799</span></h1>
-        <p>Get a personalized 4-week workout or complete training + nutrition plan tailored to your goals, plus a 1:1 strategy call to align everything.</p>
-        <ul>
-          <li>Workout Plan – ₹499</li>
-          <li>Workout + Nutrition Plan – ₹799</li>
-        </ul>
-        <a href="https://forms.gle/yokdBG3Pk4EETb376" class="cta-button">Book Now</a>
-      </div>
-    </section>
-
-    <section class="section theme-section theme-blue">
-      <div class="booking-box">
-        <img src="images/Schedule.webp" alt="Training Icon">
-        <h1>Book an Online Coaching Session <span style="color:#2E3192">₹499</span></h1>
-        <p>Train with me 1-on-1 from anywhere. Perfect if you want guidance, form checks or progress tuning. Book your next session now.</p>
-        <ul>
-          <li>One-Time Personal Training Session</li>
-          <li>₹499 per session</li>
-        </ul>
-        <a href="https://forms.gle/hAvZr3PbEKC92pZt7" class="cta-button">Book Session</a>
-      </div>
-    </section>
-  </div>
-  <footer class="site-footer">
-  <div class="site-footer-inner">
-    <nav class="site-footer-nav" aria-label="Footer navigation">
-      <a href="/">Home</a>
-      <a href="/Blog%26R">Blogs &amp; Resources</a>
-      <a href="/ofp">Online Fitness Program</a>
-      <a href="/recommended">Recommendations</a>
-      <a href="/About">About</a>
-      <a href="/contact">Contact Us</a>
-      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/privacy">Privacy Policy</a>
-      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/terms">Terms &amp; Conditions</a>
-      <a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/refund">Refund &amp; Cancellation</a>
-    </nav>
-    <div class="site-footer-bottom">
-      <img src="images/logo.png" alt="Calishred logo">
-      <p>© 2026 Calishred Fitness. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+<header><div class="wrap nav">
+<a class="brand" href="/" aria-label="Calishred home"><img src="images/logo.png" alt="Calishred logo"><span>CALISHRED</span></a>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="/">Home</a><a href="/Blog%26R">Blogs</a><a href="/ofp">Online Fitness Program</a><a href="/recommended">Recommendations</a><a href="/About">About</a><a href="/contact">Contact</a>
+</nav>
+<a class="cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">Book a Discovery Call ↗</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Take the next step</p>
+<h1>LET'S BUILD A PLAN THAT <span class="accent">WORKS FOR YOU.</span></h1>
+<p class="lead">Choose the option that matches what you need right now—an individualised training plan with a strategy call, or a one-to-one online coaching session.</p>
+</div></section>
+<section><div class="wrap">
+<div class="section-head"><p class="eyebrow">Choose your booking</p><h2>START WITH THE <span class="accent">RIGHT SUPPORT.</span></h2><p>Both options are designed to give you practical direction. Select the service that best fits your current goal.</p></div>
+<div class="offer-grid">
+<article class="offer">
+<img class="offer-icon" src="images/Strategy.webp" alt="">
+<p class="eyebrow">Personalised planning</p>
+<h3>CUSTOM PLAN + CONSULTATION CALL</h3>
+<p class="offer-copy">Get a personalised 4-week plan tailored to your goals, plus a one-to-one strategy call to align the plan with your needs and routine.</p>
+<div class="price-line"><span class="price">₹499 / ₹799</span><span class="price-label">Choose your plan</span></div>
+<ul class="includes"><li>4-week workout plan — ₹499</li><li>4-week workout + nutrition plan — ₹799</li><li>One-to-one strategy call</li><li>Plan tailored to your goals</li></ul>
+<a class="cta" href="https://forms.gle/yokdBG3Pk4EETb376" target="_blank" rel="noopener noreferrer">Book Your Custom Plan ↗</a>
+</article>
+<article class="offer">
+<img class="offer-icon" src="images/Schedule.webp" alt="">
+<p class="eyebrow">One-to-one guidance</p>
+<h3>ONLINE COACHING SESSION</h3>
+<p class="offer-copy">Train with me one-to-one from anywhere. Ideal if you want guided training, form checks or help fine-tuning your progress.</p>
+<div class="price-line"><span class="price">₹499</span><span class="price-label">Per session</span></div>
+<ul class="includes"><li>One-time personal training session</li><li>Live online coaching</li><li>Movement and form guidance</li><li>Practical next steps for your training</li></ul>
+<a class="cta" href="https://forms.gle/hAvZr3PbEKC92pZt7" target="_blank" rel="noopener noreferrer">Book Your Session ↗</a>
+</article>
+</div>
+<div class="note">After selecting an option, you'll be taken to its booking form to submit your details and continue with the booking process.</div>
+</div></section>
+<section class="process"><div class="wrap">
+<div class="section-head"><p class="eyebrow">A simple next step</p><h2>CHOOSE. SHARE. <span class="accent">GET STARTED.</span></h2><p>No complicated process. Start with the service you need and share a few details through the relevant form.</p></div>
+<div class="process-grid">
+<article class="process-card"><div class="number">01</div><h3>CHOOSE YOUR OPTION</h3><p>Select a custom plan or a one-to-one online coaching session.</p></article>
+<article class="process-card"><div class="number">02</div><h3>SUBMIT YOUR DETAILS</h3><p>Complete the booking form linked to your selected service.</p></article>
+<article class="process-card"><div class="number">03</div><h3>ALIGN THE NEXT STEPS</h3><p>We'll use your submitted details to move the booking process forward.</p></article>
+</div>
+</div></section>
+<section class="closing"><div class="wrap">
+<h2>NOT SURE WHICH OPTION <span class="accent">IS RIGHT?</span></h2>
+<p>Book a discovery call and discuss your goals before deciding on the next step.</p>
+<a class="cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">Book a Discovery Call ↗</a>
+</div></section>
+</main>
+<footer class="site-footer"><div class="site-footer-inner">
+<nav class="site-footer-nav" aria-label="Footer navigation">
+<a href="/">Home</a><a href="/Blog%26R">Blogs &amp; Resources</a><a href="/ofp">Online Fitness Program</a><a href="/recommended">Recommendations</a><a href="/About">About</a><a href="/contact">Contact Us</a><a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/privacy">Privacy Policy</a><a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/terms">Terms &amp; Conditions</a><a href="https://merchant.razorpay.com/policy/OU4lVt2REUZDkn/refund">Refund &amp; Cancellation</a>
+</nav><div class="site-footer-bottom"><img src="images/logo.png" alt="Calishred logo"><p>© 2026 Calishred Fitness. All rights reserved.</p></div>
+</div></footer>
 </body>
 </html>
