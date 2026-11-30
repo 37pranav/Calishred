@@ -171,7 +171,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   track.setAttribute('aria-live','off');
   function showSlide(){track.style.transform='translateX(-'+(index*100)+'%)';}
   showSlide();
-  if(slides.length>1){window.setInterval(function(){index=(index+1)%slides.length;showSlide();},2000);}
+  if(slides.length>1){window.setInterval(function(){index=(index+1)%slides.length;showSlide();},5000);}
  });
 })();
 </script>
