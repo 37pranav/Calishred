@@ -85,6 +85,28 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
  #journey .resource div{padding:11px}
 }
 
+
+
+/* Results section copied from the Physique Blueprint page */
+#results.section.transform{padding:72px 0;background:#080b12;border-bottom:1px solid var(--line)}
+#results .section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:32px}
+#results .section-head p{max-width:430px;margin:0;color:var(--muted)}
+#results .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#3985ff;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+#results .eyebrow:before{content:"";width:25px;height:1px;background:#3985ff}
+#results .section-head h2{margin-top:17px}
+#results .blue{color:#3985ff}
+#results .trans-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#results .trans-card{position:relative;background:#111827;border:1px solid var(--line);overflow:hidden;border-radius:8px}
+#results .trans-pair{display:grid;grid-template-columns:1fr 1fr;height:220px}
+#results .trans-pair img{width:100%;height:100%;object-fit:cover}
+#results .trans-pair img:first-child{border-right:2px solid var(--bg)}
+#results .trans-meta{padding:14px 15px}
+#results .trans-meta strong{font:600 .95rem Oswald,sans-serif}
+#results .trans-meta span{display:block;color:var(--muted);font-size:.76rem;margin-top:3px}
+#results .section-note{margin-top:20px;color:#8290a7;font-size:.78rem}
+@media(max-width:900px){#results .trans-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){#results.section.transform{padding:48px 0}#results .section-head{display:block;margin-bottom:24px}#results .section-head p{margin-top:14px}#results .trans-grid{gap:9px}#results .trans-pair{height:160px}#results .trans-meta{padding:11px}#results .trans-meta strong{font-size:.82rem}#results .trans-meta span{font-size:.68rem}}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.carousel-track{transition:none}.btn{transition:none}}
 </style>
 </head>
@@ -128,6 +150,20 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </div></div><div class="carousel-manual-controls" aria-label="Manual slide controls"><button type="button" data-carousel-prev aria-label="Previous slide" title="Previous slide">‹</button><button type="button" data-carousel-next aria-label="Next slide" title="Next slide">›</button></div>
 
 </div></div></section>
+
+<section class="section transform" id="results"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow">Real client transformations</span><h2 style="margin-top:17px">Progress you can <span class="blue">see.</span></h2></div><p>Different starting points. Different goals. One consistent principle: a structured plan, applied with commitment.</p></div>
+<div class="trans-grid">
+<article class="trans-card"><div class="trans-pair"><img src="images/before1.jpg" alt="Client 1 before"><img src="images/after1.jpeg" alt="Client 1 after"></div><div class="trans-meta"><strong>Lean Gain</strong><span>Client transformation 01</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before2.jpeg" alt="Client 2 before"><img src="images/after2.jpg" alt="Client 2 after"></div><div class="trans-meta"><strong>Fat Loss & Definition</strong><span>Client transformation 02</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before3.jpeg" alt="Client 3 before"><img src="images/after3.jpg" alt="Client 3 after"></div><div class="trans-meta"><strong>8kg Down</strong><span>Client transformation 03</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before4.jpeg" alt="Client 4 before"><img src="images/after4.jpeg" alt="Client 4 after"></div><div class="trans-meta"><strong>Muscle Gain</strong><span>Client transformation 04</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before5.jpeg" alt="Client 5 before"><img src="images/after5.jpeg" alt="Client 5 after"></div><div class="trans-meta"><strong>Body Recomposition</strong><span>Client transformation 05</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before6.jpg" alt="Client 6 before"><img src="images/after6.jpg" alt="Client 6 after"></div><div class="trans-meta"><strong>Strength Build</strong><span>Client transformation 06</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before7.jpg" alt="Client 7 before"><img src="images/after7.jpg" alt="Client 7 after"></div><div class="trans-meta"><strong>Conditioned Cut</strong><span>Client transformation 07</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before8.jpg" alt="Client 8 before"><img src="images/after8.jpg" alt="Client 8 after"></div><div class="trans-meta"><strong>Full Rebuild</strong><span>Client transformation 08</span></div></article>
+</div><p class="section-note">Individual results vary based on starting point, consistency and adherence to the programme.</p>
+</div></section>
 
 <!-- SECTION 2: COACHING AND PROGRAMME -->
 <section class="major" id="programme"><div class="wrap">
