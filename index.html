@@ -30,6 +30,61 @@ main{overflow:hidden}.major{padding:70px 0;border-bottom:1px solid var(--line);s
 footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}.footer-inner{display:flex;flex-direction:column;gap:18px}.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px}.footer-nav a{color:var(--muted);text-decoration:none}.footer-nav a:hover{color:white}.footer-bottom{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center}.footer-bottom img{width:38px;height:38px;object-fit:contain}.footer-bottom p{color:#8995a8;font-size:.8rem}
 @media(max-width:900px){.pricing-grid{grid-template-columns:repeat(2,1fr)}.outcome-grid{grid-template-columns:repeat(2,1fr)}.steps-grid{grid-template-columns:repeat(2,1fr)}.split,.approach-grid,.coach-grid{grid-template-columns:1fr}.coach-photo img{height:330px}.visual,.visual img{min-height:260px}.feature-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.wrap{width:calc(100% - 30px)}.nav{min-height:66px;flex-wrap:wrap;padding:9px 0}.navlinks{order:3;width:100%;gap:8px 12px;flex-wrap:wrap}.navlinks a{font-size:.72rem}.nav>.btn{font-size:.72rem;min-height:39px;padding:8px 10px}.major{padding:48px 0}.hero-slide{min-height:570px;background-position:60% center}.hero-slide .slide-inner{padding:28px 21px}.proof-grid{grid-template-columns:1fr;gap:8px}.proof{padding:13px}.principle-grid,.outcome-grid,.fit-grid,.steps-grid,.journey-grid,.resource-grid,.cred-grid{grid-template-columns:1fr}.image-card{grid-template-columns:1fr}.image-card img{height:180px}.mini{grid-template-columns:82px 1fr}.mini img{width:82px;height:80px}.feature{grid-template-columns:88px 1fr;padding:15px}.feature img{width:88px;height:92px}.slide-shell{min-height:0}.slide-controls{margin-top:12px}.slide-count{font-size:.7rem}.carousel-note{display:none}.visual,.visual img{min-height:220px}.coach-photo img{height:310px}.final-slide .slide-inner{padding:48px 18px}}
+
+/* Compact the first three homepage sections without removing content */
+#why.major,#programme.major,#journey.major{padding:42px 0}
+#why .section-intro,#programme .section-intro,#journey .section-intro{margin-bottom:16px}
+#why .section-label,#programme .section-label,#journey .section-label{margin-bottom:9px}
+#why .slide-inner,#programme .slide-inner,#journey .slide-inner{padding:clamp(17px,2.4vw,27px)}
+#why .slide-shell,#programme .slide-shell,#journey .slide-shell{min-height:0}
+#why .hero-slide{min-height:390px}
+#why .hero-slide .slide-inner{padding:clamp(22px,3vw,34px)}
+#why .hero-slide h1{margin:8px 0 13px}
+#why .hero-slide .lead{margin-bottom:15px}
+#why .hero-slide .micro{margin-top:9px}
+#why .proof-grid{margin-top:14px;gap:9px}
+#why .proof{padding:13px}
+#why .split,#programme .split,#journey .split{gap:20px}
+#why .visual,#why .visual img,#programme .visual,#programme .visual img,#journey .visual,#journey .visual img{min-height:220px}
+#why .statement,#programme .statement,#journey .statement{margin-top:13px;padding:13px 16px;font-size:1.08rem}
+#why .principle-grid,#why .outcome-grid,#why .fit-grid{gap:9px;margin-top:13px}
+#why .tile,#programme .tile,#journey .tile,#journey .step,#journey .journey-card{padding:16px}
+#programme .approach-main{padding:20px}
+#programme .ticks{gap:6px;margin:12px 0}
+#programme .approach-side{gap:9px}
+#programme .mini{padding:11px;gap:11px}
+#programme .feature-grid{gap:10px}
+#programme .feature{padding:13px;gap:12px}
+#journey .coach-grid{gap:20px}
+#journey .coach-photo img{height:300px}
+#journey .cred-grid{margin-top:14px;gap:9px}
+#journey .cred{padding:12px}
+#journey .steps-grid,#journey .journey-grid{gap:9px}
+#journey .resource-grid{gap:10px}
+#journey .resource img{height:100px}
+#journey .resource div{padding:13px}
+#why .carousel-manual-controls,#programme .carousel-manual-controls,#journey .carousel-manual-controls{margin-top:7px}
+@media(max-width:650px){
+ #why.major,#programme.major,#journey.major{padding:28px 0}
+ #why .section-intro,#programme .section-intro,#journey .section-intro{margin-bottom:12px}
+ #why .hero-slide{min-height:390px}
+ #why .hero-slide .slide-inner{padding:22px 18px}
+ #why .hero-slide h1{font-size:clamp(2.35rem,11vw,3.5rem)}
+ #why .slide-inner,#programme .slide-inner,#journey .slide-inner{padding:17px}
+ #why .visual,#why .visual img,#programme .visual,#programme .visual img,#journey .visual,#journey .visual img{min-height:175px}
+ #why .visual img[style],#programme .visual img[style],#journey .visual img[style]{height:175px!important;min-height:175px!important}
+ #why .proof{padding:10px}
+ #why .principle-grid,#why .outcome-grid,#why .fit-grid{gap:7px;margin-top:10px}
+ #why .tile,#programme .tile,#journey .tile,#journey .step,#journey .journey-card{padding:13px}
+ #programme .approach-main{padding:16px}
+ #programme .feature{grid-template-columns:76px 1fr;padding:11px;gap:10px}
+ #programme .feature img{width:76px;height:76px}
+ #journey .coach-photo img{height:250px}
+ #journey .cred{padding:10px}
+ #journey .resource img{height:90px}
+ #journey .resource div{padding:11px}
+}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.carousel-track{transition:none}.btn{transition:none}}
 </style>
 </head>
