@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("currency-pending");</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Calishred combines practical strength training, movement, nutrition guidance and coaching in a structured 100-day fitness challenge.">
@@ -11,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+.currency-pending [data-currency-inr][data-currency-usd]{visibility:hidden}
 :root{--bg:#05070d;--panel:#0c1220;--panel2:#101a2d;--blue:#176bff;--bright:#3985ff;--white:#f7f9ff;--muted:#aab4c6;--line:rgba(89,143,255,.22);--max:1120px}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--bg);color:var(--white);font:16px/1.68 Inter,Arial,sans-serif}a{color:inherit}img{max-width:100%;display:block}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
 header{position:sticky;top:0;z-index:30;background:rgba(5,7,13,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:600 1.4rem Oswald,sans-serif;letter-spacing:.1em}.brand img{width:43px;height:43px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:18px}.navlinks a{color:var(--muted);font-size:.82rem;text-decoration:none}.navlinks a:hover{color:white}
@@ -132,6 +134,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.carousel-track{transition:none}.btn{transition:none}}
 </style>
+<script src="/currency.js" defer></script>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -253,10 +256,10 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section class="major" id="pricing"><div class="wrap">
 <div class="section-intro pricing-intro"><p class="section-label">Monthly coaching</p><h2>MONTHLY COACHING. <span class="accent">BUILT AROUND YOUR COMMITMENT.</span></h2><p>Our lower-priced, ongoing coaching option gives you structured training, nutrition guidance and accountability with flexible commitment periods. Choose the duration that fits your goals and compare the savings.</p></div>
 <div class="pricing-grid">
-<article class="price-card"><p class="duration">1 MONTH</p><p class="actual">$43</p><p class="discount">$38</p><p class="saving">YOU SAVE $5 · 12.5% OFF</p><p class="caption">$38 for one month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 1 Month</a></article>
-<article class="price-card"><p class="duration">3 MONTHS</p><p class="actual">$130</p><p class="discount">$108</p><p class="saving">YOU SAVE $22 · 16.7% OFF</p><p class="caption">About $36 per month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 3 Months</a></article>
-<article class="price-card featured"><p class="popular">BEST VALUE</p><p class="duration">6 MONTHS</p><p class="actual">$260</p><p class="discount">$162</p><p class="saving">YOU SAVE $98 · 37.5% OFF</p><p class="caption">$27 per month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 6 Months</a></article>
-<article class="price-card"><p class="duration">12 MONTHS</p><p class="actual">$520</p><p class="discount">$293</p><p class="saving">YOU SAVE $227 · 43.75% OFF</p><p class="caption">$24 per month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 12 Months</a></article>
+<article class="price-card"><p class="duration">1 MONTH</p><p class="actual" data-currency-inr="₹4,000" data-currency-usd="$43">$43</p><p class="discount" data-currency-inr="₹3,500" data-currency-usd="$38">$38</p><p class="saving" data-currency-inr="YOU SAVE ₹500 · 12.5% OFF" data-currency-usd="YOU SAVE $5 · 12.5% OFF">YOU SAVE $5 · 12.5% OFF</p><p class="caption" data-currency-inr="₹3,500 for one month" data-currency-usd="$38 for one month">$38 for one month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 1 Month</a></article>
+<article class="price-card"><p class="duration">3 MONTHS</p><p class="actual" data-currency-inr="₹12,000" data-currency-usd="$130">$130</p><p class="discount" data-currency-inr="₹10,000" data-currency-usd="$108">$108</p><p class="saving" data-currency-inr="YOU SAVE ₹2,000 · 16.7% OFF" data-currency-usd="YOU SAVE $22 · 16.7% OFF">YOU SAVE $22 · 16.7% OFF</p><p class="caption" data-currency-inr="About ₹3,333 per month" data-currency-usd="About $36 per month">About $36 per month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 3 Months</a></article>
+<article class="price-card featured"><p class="popular">BEST VALUE</p><p class="duration">6 MONTHS</p><p class="actual" data-currency-inr="₹24,000" data-currency-usd="$260">$260</p><p class="discount" data-currency-inr="₹15,000" data-currency-usd="$162">$162</p><p class="saving" data-currency-inr="YOU SAVE ₹9,000 · 37.5% OFF" data-currency-usd="YOU SAVE $98 · 37.5% OFF">YOU SAVE $98 · 37.5% OFF</p><p class="caption" data-currency-inr="₹2,500 per month" data-currency-usd="$27 per month">$27 per month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 6 Months</a></article>
+<article class="price-card"><p class="duration">12 MONTHS</p><p class="actual" data-currency-inr="₹48,000" data-currency-usd="$520">$520</p><p class="discount" data-currency-inr="₹27,000" data-currency-usd="$293">$293</p><p class="saving" data-currency-inr="YOU SAVE ₹21,000 · 43.75% OFF" data-currency-usd="YOU SAVE $227 · 43.75% OFF">YOU SAVE $227 · 43.75% OFF</p><p class="caption" data-currency-inr="₹2,250 per month" data-currency-usd="$24 per month">$24 per month</p><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Choose 12 Months</a></article>
 </div>
 <p class="pricing-note">Book a discovery call to discuss your goals and confirm the right coaching option. Payment details are shared after the call.</p></section>
 
