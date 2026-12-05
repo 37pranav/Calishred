@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<script>document.documentElement.classList.add("currency-pending");</script>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -11,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+.currency-pending [data-currency-inr][data-currency-usd]{visibility:hidden}
 :root{--bg:#05070d;--panel:#0c1220;--panel2:#101a2d;--blue:#176bff;--bright:#3985ff;--white:#f7f9ff;--muted:#aab4c6;--line:rgba(89,143,255,.22)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--white);font:16px/1.65 Inter,Arial,sans-serif}
@@ -69,6 +71,7 @@ footer{padding:30px 20px;background:#05070d;border-top:1px solid var(--line);col
 @media(max-width:600px){.wrap{width:calc(100% - 30px)}.hero{padding:68px 0 60px}main section{padding:55px 0}.offer{padding:24px}.site-footer{padding:26px 18px}.site-footer-nav{gap:12px 16px}.site-footer-nav a{font-size:.8rem}.cta{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script src="/currency.js" defer></script>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -85,8 +88,8 @@ footer{padding:30px 20px;background:#05070d;border-top:1px solid var(--line);col
 <p class="eyebrow">Personalised planning</p>
 <h3>CUSTOM PLAN + CONSULTATION CALL</h3>
 <p class="offer-copy">Get a personalised 4-week plan tailored to your goals, plus a one-to-one strategy call to align the plan with your needs and routine.</p>
-<div class="price-line"><span class="price">$5 / $9</span><span class="price-label">Choose your plan</span></div>
-<ul class="includes"><li>4-week workout plan — $5</li><li>4-week workout + nutrition plan — $9</li><li>One-to-one strategy call</li><li>Plan tailored to your goals</li></ul>
+<div class="price-line"><span class="price" data-currency-inr="₹499 / ₹799" data-currency-usd="$5 / $9">$5 / $9</span><span class="price-label">Choose your plan</span></div>
+<ul class="includes"><li data-currency-inr="4-week workout plan — ₹499" data-currency-usd="4-week workout plan — $5">4-week workout plan — $5</li><li data-currency-inr="4-week workout + nutrition plan — ₹799" data-currency-usd="4-week workout + nutrition plan — $9">4-week workout + nutrition plan — $9</li><li>One-to-one strategy call</li><li>Plan tailored to your goals</li></ul>
 <a class="cta" href="https://forms.gle/yokdBG3Pk4EETb376" target="_blank" rel="noopener noreferrer">Book Your Custom Plan ↗</a>
 </article>
 <article class="offer">
@@ -94,7 +97,7 @@ footer{padding:30px 20px;background:#05070d;border-top:1px solid var(--line);col
 <p class="eyebrow">One-to-one guidance</p>
 <h3>ONLINE COACHING SESSION</h3>
 <p class="offer-copy">Train with me one-to-one from anywhere. Ideal if you want guided training, form checks or help fine-tuning your progress.</p>
-<div class="price-line"><span class="price">$11</span><span class="price-label">Per session</span></div>
+<div class="price-line"><span class="price" data-currency-inr="₹1,050" data-currency-usd="$11">$11</span><span class="price-label">Per session</span></div>
 <ul class="includes"><li>One-time personal training session</li><li>Live online coaching</li><li>Movement and form guidance</li><li>Practical next steps for your training</li></ul>
 <a class="cta" href="https://forms.gle/hAvZr3PbEKC92pZt7" target="_blank" rel="noopener noreferrer">Book Your Session ↗</a>
 </article>
