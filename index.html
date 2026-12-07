@@ -33,12 +33,12 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(max-width:900px){.pricing-grid{grid-template-columns:repeat(2,1fr)}.outcome-grid{grid-template-columns:repeat(2,1fr)}.steps-grid{grid-template-columns:repeat(2,1fr)}.split,.approach-grid,.coach-grid{grid-template-columns:1fr}.coach-photo img{height:330px}.visual,.visual img{min-height:260px}.feature-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.wrap{width:calc(100% - 30px)}.nav{min-height:66px;flex-wrap:wrap;padding:9px 0}.navlinks{order:3;width:100%;gap:8px 12px;flex-wrap:wrap}.navlinks a{font-size:.72rem}.nav>.btn{font-size:.72rem;min-height:39px;padding:8px 10px}.major{padding:48px 0}.hero-slide{min-height:570px;background-position:60% center}.hero-slide .slide-inner{padding:28px 21px}.proof-grid{grid-template-columns:1fr;gap:8px}.proof{padding:13px}.principle-grid,.outcome-grid,.fit-grid,.steps-grid,.journey-grid,.resource-grid,.cred-grid{grid-template-columns:1fr}.image-card{grid-template-columns:1fr}.image-card img{height:180px}.mini{grid-template-columns:82px 1fr}.mini img{width:82px;height:80px}.feature{grid-template-columns:88px 1fr;padding:15px}.feature img{width:88px;height:92px}.slide-shell{min-height:0}.slide-controls{margin-top:12px}.slide-count{font-size:.7rem}.carousel-note{display:none}.visual,.visual img{min-height:220px}.coach-photo img{height:310px}.final-slide .slide-inner{padding:48px 18px}}
 
-/* Compact the first three homepage sections without removing content */
-#why.major,#programme.major,#journey.major{padding:42px 0}
-#why .section-intro,#programme .section-intro,#journey .section-intro{margin-bottom:16px}
-#why .section-label,#programme .section-label,#journey .section-label{margin-bottom:9px}
-#why .slide-inner,#programme .slide-inner,#journey .slide-inner{padding:clamp(17px,2.4vw,27px)}
-#why .slide-shell,#programme .slide-shell,#journey .slide-shell{min-height:0}
+/* Compact homepage sections while preserving the existing visual system */
+#why.major,#programme.major,#journey.major,#coach.major{padding:42px 0}
+#why .section-intro,#programme .section-intro,#journey .section-intro,#coach .section-intro{margin-bottom:16px}
+#why .section-label,#programme .section-label,#journey .section-label,#coach .section-label{margin-bottom:9px}
+#why .slide-inner,#programme .slide-inner,#journey .slide-inner,#coach .slide-inner{padding:clamp(17px,2.4vw,27px)}
+#why .slide-shell,#programme .slide-shell,#journey .slide-shell,#coach .slide-shell{min-height:0}
 #why .hero-slide{min-height:390px}
 #why .hero-slide .slide-inner{padding:clamp(22px,3vw,34px)}
 #why .hero-slide h1{margin:8px 0 13px}
@@ -57,22 +57,24 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 #programme .mini{padding:11px;gap:11px}
 #programme .feature-grid{gap:10px}
 #programme .feature{padding:13px;gap:12px}
-#journey .coach-grid{gap:20px}
-#journey .coach-photo img{height:300px}
-#journey .cred-grid{margin-top:14px;gap:9px}
-#journey .cred{padding:12px}
+#coach .coach-grid{gap:20px}
+#coach .coach-photo img{height:300px}
+#coach .cred-grid{margin-top:14px;gap:9px}
+#coach .cred{padding:12px}
 #journey .steps-grid,#journey .journey-grid{gap:9px}
+#journey .journey-next{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+#journey .journey-next h3{margin:5px 0 0;font-size:clamp(1.15rem,2vw,1.55rem)}
 #journey .resource-grid{gap:10px}
 #journey .resource img{height:100px}
 #journey .resource div{padding:13px}
 #why .carousel-manual-controls,#programme .carousel-manual-controls,#journey .carousel-manual-controls{margin-top:7px}
 @media(max-width:650px){
- #why.major,#programme.major,#journey.major{padding:28px 0}
- #why .section-intro,#programme .section-intro,#journey .section-intro{margin-bottom:12px}
+ #why.major,#programme.major,#journey.major,#coach.major{padding:28px 0}
+ #why .section-intro,#programme .section-intro,#journey .section-intro,#coach .section-intro{margin-bottom:12px}
  #why .hero-slide{min-height:390px}
  #why .hero-slide .slide-inner{padding:22px 18px}
  #why .hero-slide h1{font-size:clamp(2.35rem,11vw,3.5rem)}
- #why .slide-inner,#programme .slide-inner,#journey .slide-inner{padding:17px}
+ #why .slide-inner,#programme .slide-inner,#journey .slide-inner,#coach .slide-inner{padding:17px}
  #why .visual,#why .visual img,#programme .visual,#programme .visual img,#journey .visual,#journey .visual img{min-height:175px}
  #why .visual img[style],#programme .visual img[style],#journey .visual img[style]{height:175px!important;min-height:175px!important}
  #why .proof{padding:10px}
@@ -81,8 +83,8 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
  #programme .approach-main{padding:16px}
  #programme .feature{grid-template-columns:76px 1fr;padding:11px;gap:10px}
  #programme .feature img{width:76px;height:76px}
- #journey .coach-photo img{height:250px}
- #journey .cred{padding:10px}
+ #coach .coach-photo img{height:250px}
+ #coach .cred{padding:10px}
  #journey .resource img{height:90px}
  #journey .resource div{padding:11px}
 }
@@ -228,20 +230,11 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <!-- SECTION 3: PROCESS, COACH AND RESOURCES -->
 <section class="major" id="journey"><div class="wrap">
-<div class="section-intro"><p class="section-label">Your coaching journey</p><h2>UNDERSTAND. BUILD. <span class="accent">PROGRESS.</span></h2><p>A straightforward process that turns broad goals into actions you can follow and review. Meet your coach and explore the resources that support your progress.</p></div>
+<div class="section-intro"><p class="section-label">Your coaching journey</p><h2>UNDERSTAND. BUILD. <span class="accent">PROGRESS.</span></h2><p>A straightforward process that turns your goals into a clear plan, consistent action and measurable progress. Explore the steps and resources that support your journey.</p></div>
 <div class="carousel" data-carousel data-autoplay="true" aria-label="Coaching journey carousel"><div class="carousel-viewport"><div class="carousel-track">
 <article class="slide"><div class="slide-shell"><div class="slide-inner"><p class="eyebrow">The coaching process</p><h2>SIMPLE PROCESS. <span class="accent">CLEAR DIRECTION.</span></h2><p class="muted" style="margin-bottom:20px">A straightforward process that turns broad goals into actions you can follow and review.</p>
-<div class="steps-grid"><article class="step"><h3>UNDERSTAND</h3><p>We look at your goals, experience, schedule, preferences and limitations.</p></article><article class="step"><h3>BUILD</h3><p>Get a structured training and nutrition approach matched to your starting point.</p></article><article class="step"><h3>TRACK</h3><p>Use your coaching app and regular check-ins to monitor habits and progress.</p></article><article class="step"><h3>ADJUST</h3><p>Review what is working, address roadblocks and progress your plan over time.</p></article></div></div></div></article>
-<article class="slide"><div class="slide-shell"><div class="slide-inner"><p class="eyebrow">Your coaching journey</p><h2>THREE STEPS. <span class="accent">THEN WE GET TO WORK.</span></h2>
-<div class="journey-grid" style="margin-top:20px"><article class="journey-card"><h3>DISCOVERY CALL</h3><p>Discuss your goals, current routine and challenges. We'll establish whether the programme is right for you.</p></article><article class="journey-card"><h3>GET SET UP</h3><p>Complete your onboarding and health-history forms, receive app access and get your initial workout and nutrition guidance.</p></article><article class="journey-card"><h3>TRAIN, TRACK, IMPROVE</h3><p>Follow your plan, track your habits and use weekly coaching to make adjustments and stay accountable.</p></article></div>
-<div class="actions" style="margin-top:20px"><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Book a Discovery Call</a></div></div></div></article>
-<article class="slide"><div class="slide-shell"><div class="slide-inner"><div class="coach-grid">
-<div class="coach-photo"><img src="images/pranav.webp" alt="Pranav, founder and head coach at Calishred"></div>
-<div class="copy"><p class="eyebrow">Meet your coach</p><h2>BUILT THROUGH PRACTICE. <span class="accent">REFINED THROUGH EXPERIENCE.</span></h2>
-<p>I'm Pranav, founder of Calishred Fitness. I've been practising and exploring fitness since 2012, with a continuing interest in strength training, calisthenics, movement and practical approaches to physical development.</p>
-<p>My coaching brings those interests into a structured process: understand the person, build the fundamentals, track progress and make adjustments that support consistency.</p>
-<p>The goal is not to make fitness unnecessarily complicated. It is to help you become stronger, more capable and more confident in your own body.</p><a class="btn secondary" href="/About">More About Calishred ↗</a></div></div>
-<div class="cred-grid"><div class="cred"><strong>Since 2012</strong><span>More than a decade of personal practice</span></div><div class="cred"><strong>Fundamentals First</strong><span>Strength, movement and consistency</span></div><div class="cred"><strong>Coaching That Adapts</strong><span>Built around your starting point and routine</span></div></div></div></div></article>
+<div class="steps-grid"><article class="step"><h3>UNDERSTAND</h3><p>We look at your goals, experience, schedule, preferences and limitations.</p></article><article class="step"><h3>BUILD</h3><p>Get a structured training and nutrition approach matched to your starting point.</p></article><article class="step"><h3>TRACK</h3><p>Use your coaching app and regular check-ins to monitor habits and progress.</p></article><article class="step"><h3>ADJUST</h3><p>Review what is working, address roadblocks and progress your plan over time.</p></article></div>
+<div class="journey-next"><p class="eyebrow">Your first steps</p><h3>THREE STEPS. <span class="accent">THEN WE GET TO WORK.</span></h3><div class="journey-grid" style="margin-top:15px"><article class="journey-card"><h3>DISCOVERY CALL</h3><p>Discuss your goals, current routine and challenges. We'll establish whether the programme is right for you.</p></article><article class="journey-card"><h3>GET SET UP</h3><p>Complete your onboarding and health-history forms, receive app access and get your initial workout and nutrition guidance.</p></article><article class="journey-card"><h3>TRAIN, TRACK, IMPROVE</h3><p>Follow your plan, track your habits and use weekly coaching to make adjustments and stay accountable.</p></article></div><div class="actions" style="margin-top:18px"><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Book a Discovery Call</a></div></div></div></div></article>
 <article class="slide"><div class="slide-shell"><div class="slide-inner"><p class="eyebrow">Keep learning</p><h2>UNDERSTAND FITNESS. <span class="accent">MAKE BETTER DECISIONS.</span></h2><p class="muted" style="margin-bottom:20px">Explore practical guidance that helps you make sense of training, nutrition and movement.</p>
 <div class="resource-grid">
 <a class="resource" href="/blog%26resources"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=650&q=80" alt="Strength training"><div><h3>STRENGTH & CALISTHENICS</h3><p>Build your understanding of strength, bodyweight training and progressive movement.</p></div></a>
@@ -251,6 +244,17 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </div></div><div class="carousel-manual-controls" aria-label="Manual slide controls"><button type="button" data-carousel-prev aria-label="Previous slide" title="Previous slide">‹</button><button type="button" data-carousel-next aria-label="Next slide" title="Next slide">›</button></div>
 
 </div></div></section>
+
+<!-- INDEPENDENT SECTION: MEET YOUR COACH -->
+<section class="major" id="coach"><div class="wrap">
+<div class="section-intro"><p class="section-label">Meet your coach</p><h2>BUILT THROUGH PRACTICE. <span class="accent">REFINED THROUGH EXPERIENCE.</span></h2><p>Get to know the person behind Calishred and the principles that shape the coaching approach.</p></div>
+<div class="slide-shell"><div class="slide-inner"><div class="coach-grid">
+<div class="coach-photo"><img src="images/pranav.webp" alt="Pranav, founder and head coach at Calishred"></div>
+<div class="copy"><p>I'm Pranav, founder of Calishred Fitness. I've been practising and exploring fitness since 2012, with a continuing interest in strength training, calisthenics, movement and practical approaches to physical development.</p>
+<p>My coaching brings those interests into a structured process: understand the person, build the fundamentals, track progress and make adjustments that support consistency.</p>
+<p>The goal is not to make fitness unnecessarily complicated. It is to help you become stronger, more capable and more confident in your own body.</p><a class="btn secondary" href="/About">More About Calishred ↗</a></div></div>
+<div class="cred-grid"><div class="cred"><strong>Since 2012</strong><span>More than a decade of personal practice</span></div><div class="cred"><strong>Fundamentals First</strong><span>Strength, movement and consistency</span></div><div class="cred"><strong>Coaching That Adapts</strong><span>Built around your starting point and routine</span></div></div></div></div>
+</div></section>
 
 <!-- SECTION 4: PRICING -->
 <section class="major" id="pricing"><div class="wrap">
