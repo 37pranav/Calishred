@@ -45,6 +45,20 @@
     .footerbrand img{width:125px;margin:0 auto 8px}
     @media(max-width:850px){.nav{padding:12px 0;flex-wrap:wrap}.navlinks{order:3;width:100%;gap:10px 16px}.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:560px){.team-grid{grid-template-columns:1fr}.card img{height:280px}.team{padding:38px 0 55px}.cta{margin-left:auto}}
+
+    .founder-story{margin-top:42px;padding:30px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#101a2d,var(--panel))}
+    .founder-header{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center;padding-bottom:25px;border-bottom:1px solid var(--line)}
+    .founder-header img{width:150px;height:150px;object-fit:cover;object-position:center 25%;border-radius:8px;border:1px solid var(--line)}
+    .founder-header h2{font-size:2rem;margin:3px 0 8px}
+    .founder-intro{max-width:720px;color:#c4cede}
+    .founder-chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+    .founder-chapter{padding:20px;border:1px solid var(--line);border-radius:8px;background:rgba(5,7,13,.48)}
+    .chapter-label{color:#8db9ff;font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:10px}
+    .founder-chapter h2{font-size:1.2rem;min-height:2.7em;margin-bottom:12px}
+    .founder-chapter p:not(.chapter-label){color:var(--muted);font-size:.86rem;margin:10px 0}
+    @media(max-width:850px){.founder-chapters{grid-template-columns:1fr}.founder-chapter h2{min-height:0}}
+    @media(max-width:560px){.founder-story{margin-top:26px;padding:17px}.founder-header{grid-template-columns:88px 1fr;gap:14px}.founder-header img{width:88px;height:100px}.founder-header h2{font-size:1.5rem}}
+
   </style>
 <style id="site-footer-consistency">
 .site-footer{background:#05070d;color:#aab4c6;border-top:1px solid rgba(89,143,255,.22);padding:30px 20px;font-family:Inter,Arial,sans-serif;line-height:1.5}
@@ -89,16 +103,39 @@
             <a href="https://www.linkedin.com/in/nikhilsourav/" target="_blank" rel="noopener noreferrer">↗ LinkedIn</a>
           </div>
         </article>
-        <article class="card">
-          <img src="images/pranav.webp" alt="Pranav, founder and head coach" loading="lazy">
-          <div class="card-content">
-            <h2>Pranav</h2>
-            <div class="role">Founder & Head Coach</div>
-            <p>Creator of Calishred, bringing together more than a decade of personal training practice, learning and experimentation since 2012.</p>
-            <p class="quote">“I lift, I build, I coach — and occasionally debug the site too.”</p>
-          </div>
-        </article>
+
       </div>
+      <section class="founder-story" aria-labelledby="founder-name">
+        <div class="founder-header">
+          <img src="images/pranav.webp" alt="Pranav, founder and head coach" loading="lazy">
+          <div>
+            <p class="role">Founder &amp; Head Coach</p>
+            <h2 id="founder-name">Pranav</h2>
+            <p class="founder-intro">The person behind Calishred — shaped by a personal pursuit of strength and a commitment to helping others become stronger, more capable and confident.</p>
+          </div>
+        </div>
+        <div class="founder-chapters">
+          <article class="founder-chapter">
+            <p class="chapter-label">01 / My Journey</p>
+            <h2>FROM A PERSONAL GOAL TO A LIFELONG PRACTICE.</h2>
+            <p>My fitness journey began in 2012 as a weak, underweight kid who simply wanted to become stronger. What started with push-ups, bodyweight exercises and improvised weights gradually evolved into a deeper interest in strength training, powerlifting, hypertrophy, fat loss and endurance.</p>
+            <p>Over the years, I've spent more than a decade practising, experimenting and learning through my own training. This hands-on experience has given me practical insights into what it takes to build strength, develop discipline and make fitness a sustainable part of life.</p>
+            <p>Training transformed more than my physique. It built my confidence, changed my perspective and taught me to approach challenges with discipline and resilience.</p>
+          </article>
+          <article class="founder-chapter">
+            <p class="chapter-label">02 / The Coach</p>
+            <h2>TURNING EXPERIENCE INTO COACHING.</h2>
+            <p>I began coaching professionally in 2016, starting at a gym before moving into personal training at clients' homes and eventually online coaching.</p>
+            <p>In 2019, I started building Calishred as a platform for my coaching services. I also pursued professional education through ISSA, earning certifications in personal training, nutrition and exercise therapy.</p>
+            <p>With a Bachelor's degree in Computer Science, I had the option of pursuing a career in technology. Instead, I chose to follow my passion for fitness and help others discover their strength and potential.</p>
+          </article>
+          <article class="founder-chapter">
+            <p class="chapter-label">03 / My Philosophy</p>
+            <h2>FITNESS BEYOND APPEARANCE.</h2>
+            <p>I believe fitness is about more than building muscle or changing how you look. It's about becoming stronger, more capable and more confident in everyday life.</p>
+          </article>
+        </div>
+      </section>
     </div>
   </section>
 </main>
