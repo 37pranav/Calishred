@@ -36,16 +36,13 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 /* Compact homepage sections while preserving the existing visual system */
 #why.major,#programme.major,#journey.major,#coach.major{padding:42px 0}
 #coach .issa-credentials{display:flex;align-items:center;gap:18px;margin:20px 0 16px;padding:16px;border:1px solid rgba(255,190,35,.28);border-radius:12px;background:linear-gradient(135deg,rgba(255,190,35,.09),rgba(255,255,255,.025))}
-#coach .issa-seal{flex:0 0 116px;width:116px;height:116px;border:5px solid #f5f5f5;outline:2px solid #f5f5f5;outline-offset:3px;border-radius:50%;background:#292929;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:9px;box-shadow:0 0 0 8px rgba(255,190,35,.08)}
-#coach .issa-seal-top{font:600 6px/1.2 Inter,sans-serif;letter-spacing:.08em}
-#coach .issa-seal strong{font:900 1.75rem/1 Oswald,sans-serif;letter-spacing:-.04em;color:#ffbf24;margin:7px 0}
-#coach .issa-seal-bottom{font:800 10px/1 Oswald,sans-serif;letter-spacing:.18em}
+#coach .issa-seal{flex:0 0 116px;width:116px;height:116px;object-fit:contain;border-radius:50%;background:#fff;box-shadow:0 0 0 8px rgba(255,190,35,.08)}
 #coach .issa-credentials-copy{min-width:0}
 #coach .issa-kicker{color:#ffbf24;font-size:.7rem;font-weight:800;letter-spacing:.13em;margin:0 0 7px}
 #coach .issa-credentials-copy ul{display:grid;grid-template-columns:1fr 1fr;gap:7px 14px;padding:0;margin:0;list-style:none}
 #coach .issa-credentials-copy li{position:relative;padding-left:13px;color:#ffd36a;font-size:.82rem;font-weight:700;line-height:1.35;list-style:none}
 #coach .issa-credentials-copy li:before{content:"";position:absolute;left:0;top:.43em;width:6px;height:6px;border-radius:50%;background:#ffbf24}
-@media(max-width:600px){#coach .issa-credentials{gap:14px;padding:13px}#coach .issa-seal{flex-basis:88px;width:88px;height:88px;padding:7px}#coach .issa-seal strong{font-size:1.35rem;margin:5px 0}#coach .issa-seal-top{font-size:5px}#coach .issa-seal-bottom{font-size:8px}#coach .issa-credentials-copy ul{grid-template-columns:1fr;gap:5px}#coach .issa-credentials-copy li{font-size:.76rem}}
+@media(max-width:600px){#coach .issa-credentials{gap:14px;padding:13px}#coach .issa-seal{flex-basis:88px;width:88px;height:88px}#coach .issa-credentials-copy ul{grid-template-columns:1fr;gap:5px}#coach .issa-credentials-copy li{font-size:.76rem}}
 #coach.major{padding:42px 0}
 #why .section-intro,#programme .section-intro,#journey .section-intro,#coach .section-intro{margin-bottom:16px}
 #why .section-label,#programme .section-label,#journey .section-label,#coach .section-label{margin-bottom:9px}
@@ -270,7 +267,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="section-intro"><p class="section-label">Meet your coach</p><h2>BUILT THROUGH PRACTICE. <span class="accent">REFINED THROUGH EXPERIENCE.</span></h2><p>I'm Pranav, founder of Calishred Fitness. My journey began in 2012 with a simple goal: to become stronger. Years of personal training, experimentation and professional coaching have shaped the practical, structured approach I bring to helping others build strength and make fitness part of everyday life.</p></div>
 <div class="slide-shell"><div class="slide-inner"><div class="coach-grid">
 <div class="coach-photo"><img src="images/pranav.webp" alt="Pranav, founder and head coach at Calishred"></div>
-<div class="copy"><p>My coaching focuses on understanding the person, building the fundamentals, tracking progress and making adjustments that support consistency.</p><p>The goal is to help you become stronger, more capable and more confident in your own body.</p><div class="issa-credentials"><div class="issa-seal" aria-label="ISSA Certified"><span class="issa-seal-top">INTERNATIONAL SPORTS SCIENCES ASSOCIATION</span><strong>ISSA</strong><span class="issa-seal-bottom">CERTIFIED</span></div><div class="issa-credentials-copy"><p class="issa-kicker">PROFESSIONALLY CERTIFIED</p><ul><li>Certified Personal Trainer</li><li>Nutritionist</li><li>Exercise Therapy Specialist</li><li>Fitness Coach</li></ul></div></div><a class="btn secondary" href="/About">Explore My Journey ↗</a></div></div></div></div>
+<div class="copy"><p>My coaching focuses on understanding the person, building the fundamentals, tracking progress and making adjustments that support consistency.</p><p>The goal is to help you become stronger, more capable and more confident in your own body.</p><div class="issa-credentials"><img class="issa-seal" src="Cert_Logo_new.png" alt="ISSA Certified badge"><div class="issa-credentials-copy"><p class="issa-kicker">PROFESSIONALLY CERTIFIED</p><ul><li>Certified Personal Trainer</li><li>Nutritionist</li><li>Exercise Therapy Specialist</li><li>Fitness Coach</li></ul></div></div><a class="btn secondary" href="/About">Explore My Journey ↗</a></div></div></div></div>
 </div></section>
 
 <!-- SECTION 5: FAQ AND FINAL CTA -->
