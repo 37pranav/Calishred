@@ -346,4 +346,30 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
  });
 })();
 </script>
+<script>
+(function(){
+ function positionHomepageAtSectionTransition(){
+  if(window.location.hash) return;
+  const results=document.getElementById('results');
+  const programme=document.getElementById('programme');
+  const header=document.querySelector('header');
+  if(!results||!programme) return;
+  const boundary=results.getBoundingClientRect().bottom+window.scrollY;
+  const headerHeight=header?header.getBoundingClientRect().height:0;
+  const visibleHeight=Math.max(0,window.innerHeight-headerHeight);
+  const target=Math.max(0,boundary-(headerHeight+window.innerHeight)/2);
+  window.scrollTo(0,target);
+ }
+ function scheduleInitialPosition(){
+  requestAnimationFrame(function(){
+   requestAnimationFrame(positionHomepageAtSectionTransition);
+  });
+ }
+ if(document.readyState==='complete'){
+  scheduleInitialPosition();
+ }else{
+  window.addEventListener('load',scheduleInitialPosition,{once:true});
+ }
+})();
+</script>
 </body></html>
