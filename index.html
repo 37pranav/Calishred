@@ -137,8 +137,8 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 #results .blue{color:#3985ff}
 #results .trans-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 #results .trans-card{position:relative;background:#111827;border:1px solid var(--line);overflow:hidden;border-radius:8px}
-#results .trans-pair{display:grid;grid-template-columns:1fr 1fr;height:220px}
-#results .trans-pair img{width:100%;height:100%;object-fit:cover}
+#results .trans-pair{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:8/5;height:auto}
+#results .trans-pair img{display:block;width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
 #results .trans-pair img:first-child{border-right:2px solid var(--bg)}
 #results .trans-meta{padding:14px 15px}
 #results .trans-meta strong{font:600 .95rem Oswald,sans-serif}
@@ -228,7 +228,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section class="section transform" id="results"><div class="wrap">
 <div class="section-head"><div><span class="eyebrow">Real client transformations</span><h2 style="margin-top:17px">Progress you can <span class="blue">see.</span></h2></div><p>Different starting points. Different goals. One consistent principle: a structured plan, applied with commitment.</p></div>
 <div class="trans-grid">
-<article class="trans-card"><div class="trans-pair"><img src="images/before1.jpg" alt="Client 1 before"><img src="images/after1.jpeg" alt="Client 1 after"></div><div class="trans-meta"><strong>Lean Gain</strong><span>Client transformation 01</span></div></article>
+<article class="trans-card"><div class="trans-pair"><img src="images/before1.jpg" alt="Client 1 before"><img src="images/after1.jpeg" alt="Client 1 after" style="object-position:50% 75%"></div><div class="trans-meta"><strong>Lean Gain</strong><span>Client transformation 01</span></div></article>
 <article class="trans-card"><div class="trans-pair"><img src="images/before2.jpeg" alt="Client 2 before"><img src="images/after2.jpg" alt="Client 2 after"></div><div class="trans-meta"><strong>Fat Loss & Definition</strong><span>Client transformation 02</span></div></article>
 <article class="trans-card"><div class="trans-pair"><img src="images/before3.jpeg" alt="Client 3 before"><img src="images/after3.jpg" alt="Client 3 after"></div><div class="trans-meta"><strong>8kg Down</strong><span>Client transformation 03</span></div></article>
 <article class="trans-card"><div class="trans-pair"><img src="images/before4.jpeg" alt="Client 4 before"><img src="images/after4.jpeg" alt="Client 4 after"></div><div class="trans-meta"><strong>Muscle Gain</strong><span>Client transformation 04</span></div></article>
