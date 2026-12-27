@@ -171,6 +171,38 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 }
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.carousel-track{transition:none}.btn{transition:none}}
+
+/* Homepage hero — blue-lit, high-contrast visual treatment */
+.home-hero{position:relative;isolation:isolate;min-height:min(760px,calc(100svh - 54px));display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 18% 45%,rgba(18,94,178,.42),transparent 48%),linear-gradient(112deg,#071a31 0%,#061326 48%,#03070e 100%);border-bottom:1px solid rgba(89,143,255,.24)}
+.home-hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(4,13,26,.24),rgba(3,7,14,.18)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85') center 43%/cover;opacity:.19;filter:saturate(.75)}
+.home-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,15,30,.9),rgba(4,10,20,.76) 56%,rgba(3,7,14,.86))}
+.hero-content{position:relative;z-index:2;padding:76px 0 68px;text-align:center;max-width:1120px}
+.hero-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;margin-bottom:19px;border:1px solid rgba(75,151,255,.32);border-radius:30px;background:rgba(12,43,78,.58);box-shadow:0 0 28px rgba(23,107,255,.18);color:#d9eaff;font-size:.68rem;font-weight:800;letter-spacing:.14em}
+.hero-kicker-dot{width:7px;height:7px;border-radius:50%;background:#55a5ff;box-shadow:0 0 12px #3985ff}
+.home-hero h1{max-width:900px;margin:0 auto 18px;font-size:clamp(3rem,8.2vw,6.2rem);line-height:.99;letter-spacing:.015em;text-shadow:0 5px 30px rgba(0,0,0,.35)}
+.hero-blue{color:#258bff;text-shadow:0 0 30px rgba(23,107,255,.2)}
+.hero-gold{color:#f2d77a;text-shadow:0 0 24px rgba(242,215,122,.12)}
+.hero-description{max-width:650px;margin:0 auto;color:#c8d5e7;font-size:clamp(.98rem,1.8vw,1.12rem);line-height:1.65}
+.hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:27px}
+.hero-actions .btn{min-width:220px;min-height:49px;font-size:.76rem;letter-spacing:.035em}
+.hero-primary{background:linear-gradient(110deg,#0878ee,#2695ff);box-shadow:0 8px 26px rgba(23,107,255,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+.hero-primary:hover{background:linear-gradient(110deg,#1687ff,#49a5ff)}
+.hero-secondary{background:rgba(4,10,19,.62);border-color:rgba(242,215,122,.68);color:#f5e5a8}
+.hero-secondary:hover{background:rgba(242,215,122,.1);border-color:#f2d77a}
+.hero-proof{display:flex;justify-content:center;gap:0;margin:36px auto 0;max-width:700px}
+.hero-proof>div{flex:1;padding:0 18px;border-right:1px solid rgba(132,166,211,.24)}
+.hero-proof>div:last-child{border-right:0}
+.hero-proof strong{display:block;color:#4a9cff;font:600 clamp(1.05rem,2vw,1.4rem) Oswald,sans-serif}
+.hero-proof>div:nth-child(2) strong{color:#f2d77a}
+.hero-proof span{display:block;margin-top:3px;color:#b7c4d7;font-size:.72rem}
+.hero-glow{position:absolute;z-index:0;pointer-events:none;border-radius:50%;filter:blur(65px);opacity:.38;animation:heroPulse 7s ease-in-out infinite alternate}
+.hero-glow-one{width:260px;height:260px;left:-110px;top:20%;background:#0878ee}
+.hero-glow-two{width:220px;height:220px;right:-100px;bottom:8%;background:#1453a4;animation-delay:-3s}
+.hero-bottom-line{position:absolute;bottom:0;left:12%;right:12%;height:1px;background:linear-gradient(90deg,transparent,rgba(57,133,255,.65),transparent)}
+@keyframes heroPulse{from{transform:scale(.85);opacity:.22}to{transform:scale(1.18);opacity:.46}}
+@media(max-width:650px){.home-hero{min-height:calc(100svh - 54px)}.hero-content{padding:58px 0 55px}.home-hero h1{font-size:clamp(2.85rem,13vw,4.4rem)}.hero-description{max-width:500px;padding:0 8px}.hero-actions{flex-direction:column;align-items:center}.hero-actions .btn{width:min(100%,330px)}.hero-proof{margin-top:30px}.hero-proof>div{padding:0 8px}.hero-proof span{font-size:.62rem}.hero-proof strong{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){.hero-glow{animation:none}}
+
 </style>
 <script src="/currency.js" defer></script>
 </head>
@@ -181,6 +213,25 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </div></header>
 <a class="btn floating-cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener">Book a Discovery Call ↗</a>
 <main>
+
+<section class="home-hero" aria-labelledby="home-hero-title">
+  <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
+  <div class="hero-content wrap">
+    <div class="hero-kicker"><span class="hero-kicker-dot"></span> STRENGTH · MOVEMENT · COACHING</div>
+    <h1 id="home-hero-title">BUILD YOUR <span class="hero-blue">STRENGTH.</span><br><span class="hero-gold">TRANSFORM</span><br>YOUR <span class="hero-blue">LIFE.</span></h1>
+    <p class="hero-description">Build a stronger, fitter body with structured training, practical nutrition guidance and coaching designed around real life.</p>
+    <div class="hero-actions">
+      <a class="btn hero-primary" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">BOOK YOUR DISCOVERY CALL <span aria-hidden="true">↗</span></a>
+      <a class="btn hero-secondary" href="#programme">EXPLORE COACHING <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-proof" aria-label="Calishred coaching highlights">
+      <div><strong>Since 2012</strong><span>Training experience</span></div>
+      <div><strong>Built around you</strong><span>Personalised coaching</span></div>
+      <div><strong>Real-life fitness</strong><span>Strength for everyday life</span></div>
+    </div>
+  </div>
+  <div class="hero-bottom-line"></div>
+</section>
 <!-- SECTION 1: WHY CALISHRED / TRANSFORMATION -->
 <section class="major" id="why"><div class="wrap">
 <div class="section-intro"><p class="section-label">The Calishred approach</p><h2>FITNESS THAT FITS <span class="accent">REAL LIFE.</span></h2><p>Start with the fundamentals, understand what matters and build a level of fitness you can sustain. </p></div>
