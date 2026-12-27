@@ -203,6 +203,11 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(max-width:650px){.home-hero{min-height:calc(100svh - 54px)}.hero-content{padding:58px 0 55px}.home-hero h1{font-size:clamp(2.85rem,13vw,4.4rem)}.hero-description{max-width:500px;padding:0 8px}.hero-actions{flex-direction:column;align-items:center}.hero-actions .btn{width:min(100%,330px)}.hero-proof{margin-top:30px}.hero-proof>div{padding:0 8px}.hero-proof span{font-size:.62rem}.hero-proof strong{font-size:1.02rem}}
 @media(prefers-reduced-motion:reduce){.hero-glow{animation:none}}
 
+
+/* Homepage FAQ: two-column layout to reduce section height */
+#faq .faq-list{max-width:1100px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;align-items:start}
+#faq .faq-list details{height:fit-content}
+@media(max-width:700px){#faq .faq-list{grid-template-columns:1fr;gap:10px}}
 </style>
 <script src="/currency.js" defer></script>
 </head>
