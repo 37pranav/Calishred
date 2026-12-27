@@ -54,6 +54,19 @@
     .footerbrand img{width:125px;margin:0 auto 8px}
     @media(max-width:850px){.nav{padding:12px 0;flex-wrap:wrap}.navlinks{order:3;width:100%;gap:10px 16px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{display:block}.section-head p{margin-top:8px}}
     @media(max-width:560px){.hero{padding:52px 0 40px}.section{padding:36px 0 10px}.resources{padding:36px 0 55px}.grid{grid-template-columns:1fr}.art{height:135px}.cta{margin-left:auto}}
+  
+    .learning-resources{padding:48px 0 76px;border-top:1px solid var(--line)}
+    .learning-resources .section-head{align-items:end}
+    .learning-resources .eyebrow{margin-bottom:10px}
+    .learning-resources h2 span{color:var(--bright)}
+    .learning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .learning-card{overflow:hidden;border:1px solid var(--line);border-radius:9px;background:linear-gradient(155deg,#101a2d,var(--panel))}
+    .learning-card img{display:block;width:100%;height:180px;object-fit:cover}
+    .learning-card div{padding:19px}
+    .learning-card h3{font-size:1.12rem;color:#8db9ff;margin-bottom:8px}
+    .learning-card p{color:var(--muted);font-size:.88rem}
+    @media(max-width:850px){.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.learning-resources{padding:36px 0 55px}.learning-grid{grid-template-columns:1fr}.learning-card img{height:160px}}
   </style>
 <style id="site-footer-consistency">
 .site-footer{background:#05070d;color:#aab4c6;border-top:1px solid rgba(89,143,255,.22);padding:30px 20px;font-family:Inter,Arial,sans-serif;line-height:1.5}
@@ -142,6 +155,31 @@
         </article>
       </div>
       <p class="closing">The goal isn't to collect more information. It's to put the right ideas into practice—consistently.</p>
+    </div>
+  </section>
+  <section class="learning-resources">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Keep learning</p>
+          <h2>UNDERSTAND FITNESS. <span>MAKE BETTER DECISIONS.</span></h2>
+        </div>
+        <p>Explore practical guidance that helps you make sense of training, nutrition and movement.</p>
+      </div>
+      <div class="learning-grid">
+        <article class="learning-card">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=650&q=80" alt="Strength training">
+          <div><h3>STRENGTH &amp; CALISTHENICS</h3><p>Build your understanding of strength, bodyweight training and progressive movement.</p></div>
+        </article>
+        <article class="learning-card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=650&q=80" alt="Balanced nutrition">
+          <div><h3>FAT LOSS &amp; NUTRITION</h3><p>Learn the fundamentals of sustainable nutrition and body composition.</p></div>
+        </article>
+        <article class="learning-card">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Fitness equipment">
+          <div><h3>RECOMMENDED EQUIPMENT</h3><p>Explore useful training equipment and resources for your setup.</p></div>
+        </article>
+      </div>
     </div>
   </section>
 </main>
