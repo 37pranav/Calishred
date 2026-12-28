@@ -322,14 +322,7 @@ main{position:relative;z-index:1;background:var(--bg)}
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="/" aria-label="Calishred home"><img src="images/logo.webp" alt="Calishred logo"><span>CALISHRED</span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-toggle-label">EXPLORE</span><span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span></button>
-<nav class="site-menu" id="site-menu" aria-label="Main navigation" hidden>
-<div class="menu-intro"><span>CALISHRED FITNESS</span><strong>Make your next move count.</strong></div>
-<div class="menu-links">
-<a href="#challenges"><span>01</span> The challenge</a><a href="#transformation"><span>02</span> The change</a><a href="#programme"><span>03</span> Coaching</a><a href="#how-it-works"><span>04</span> How it works</a><a href="#results"><span>05</span> Client results</a><a href="#faq"><span>06</span> FAQs</a>
-</div>
-<a class="menu-cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">BOOK YOUR FREE FITNESS STRATEGY CALL ↗</a>
-</nav>
+
 </div></header>
 <a class="btn floating-cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">Book Your Free Fitness Strategy Call ↗</a>
 <main>
@@ -460,18 +453,7 @@ main{position:relative;z-index:1;background:var(--bg)}
 })();
 </script>
 
-<script>
-/* Morphing navigation menu with keyboard, outside-click and escape handling. */
-(function(){
- var toggle=document.querySelector('.menu-toggle'),menu=document.getElementById('site-menu');
- if(!toggle||!menu)return;
- function close(){toggle.setAttribute('aria-expanded','false');menu.hidden=true;}
- toggle.addEventListener('click',function(){var open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));menu.hidden=!open;});
- menu.querySelectorAll('a[href^="#"]').forEach(function(link){link.addEventListener('click',close);});
- document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();toggle.focus();}});
- document.addEventListener('click',function(e){if(!menu.contains(e.target)&&!toggle.contains(e.target))close();});
-})();
-</script>
+
 
 <script>
 /* One-time section entrance choreography; respects reduced-motion preferences. */
