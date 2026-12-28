@@ -216,6 +216,21 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 #challenges .tile h3,#transformation .tile h3{margin-bottom:6px}
 #challenges .tile p,#transformation .tile p{font-size:.86rem;line-height:1.55}
 @media(max-width:650px){#challenges .tile,#transformation .tile{grid-template-columns:62px minmax(0,1fr);gap:12px;padding:14px}.tile-thumb{width:62px;height:62px}}
+
+/* Conversion-focused motion: subtle, fast, and accessible */
+.major{position:relative;isolation:isolate}
+.major::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(57,133,255,.34),transparent);pointer-events:none}
+.btn,.floating-cta,.resource,.tile,.feature,.step,.journey-card,.trans-card,.fit-item,.approach-main{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease,background-color .22s ease}
+.btn:hover,.resource:hover,.tile:hover,.feature:hover,.step:hover,.journey-card:hover,.trans-card:hover,.fit-item:hover{transform:translateY(-3px);border-color:rgba(89,143,255,.62);box-shadow:0 10px 28px rgba(0,0,0,.22),0 0 18px rgba(23,107,255,.07)}
+.btn:active,.floating-cta:active{transform:translateY(1px) scale(.985)}
+.btn:focus-visible,.floating-cta:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #8db9ff;outline-offset:4px}
+.tile-thumb,.resource img,.trans-pair img,.visual img,.feature img,.mini img{transition:transform .45s cubic-bezier(.2,.7,.2,1),filter .3s ease}
+.tile:hover .tile-thumb,.resource:hover img,.trans-card:hover .trans-pair img,.feature:hover img{transform:scale(1.035)}
+.scroll-reveal-ready{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
+.scroll-reveal-ready.is-visible{opacity:1;transform:none}
+@media(hover:none){.tile:hover,.resource:hover,.feature:hover,.step:hover,.journey-card:hover,.trans-card:hover,.fit-item:hover{transform:none;box-shadow:none}.tile:hover .tile-thumb,.resource:hover img,.trans-card:hover .trans-pair img,.feature:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.floating-cta,.resource,.tile,.feature,.step,.journey-card,.trans-card,.fit-item,.approach-main,.tile-thumb,.resource img,.trans-pair img,.visual img,.feature img,.mini img,.scroll-reveal-ready{transition:none!important;animation:none!important;transform:none!important;scroll-behavior:auto!important}.scroll-reveal-ready{opacity:1!important}}
+
 </style>
 <script src="/currency.js" defer></script>
 </head>
@@ -323,6 +338,30 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
    if(carousel.dataset.autoplay==='true'&&!manualMode){autoplayTimer=window.setInterval(function(){index=(index+1)%slides.length;showSlide();},5000);}
   }else if(previous&&next){previous.hidden=true;next.hidden=true;}
  });
+})();
+</script>
+
+
+<script>
+/* Lightweight scroll reveals; content remains visible if motion is unavailable. */
+(function(){
+  var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduceMotion||!('IntersectionObserver' in window)) return;
+  var selectors=['.section-intro','.tile','.feature','.step','.journey-card','.fit-item','.approach-main','.approach-side','.trans-card','.resource','.coach-photo','.visual','.callout','.statement','.cred'];
+  var items=Array.from(document.querySelectorAll(selectors.join(',')));
+  items.forEach(function(el,i){
+    el.classList.add('scroll-reveal-ready');
+    if(el.parentElement){
+      var siblings=Array.from(el.parentElement.children).filter(function(s){return s.classList.contains('scroll-reveal-ready');});
+      el.style.setProperty('--reveal-delay',Math.min(siblings.indexOf(el)*65,260)+'ms');
+    }
+  });
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+    });
+  },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+  items.forEach(function(el){observer.observe(el);});
 })();
 </script>
 
