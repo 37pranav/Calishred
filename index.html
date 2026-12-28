@@ -231,13 +231,64 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(hover:none){.tile:hover,.resource:hover,.feature:hover,.step:hover,.journey-card:hover,.trans-card:hover,.fit-item:hover{transform:none;box-shadow:none}.tile:hover .tile-thumb,.resource:hover img,.trans-card:hover .trans-pair img,.feature:hover img{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.floating-cta,.resource,.tile,.feature,.step,.journey-card,.trans-card,.fit-item,.approach-main,.tile-thumb,.resource img,.trans-pair img,.visual img,.feature img,.mini img,.scroll-reveal-ready{transition:none!important;animation:none!important;transform:none!important;scroll-behavior:auto!important}.scroll-reveal-ready{opacity:1!important}}
 
+
+/* Premium interaction layer: morphing navigation, restrained transitions and stacked layouts */
+header{position:sticky}
+.nav{position:relative;justify-content:space-between}
+.menu-toggle{display:inline-flex;align-items:center;gap:12px;padding:11px 14px;border:1px solid var(--line);border-radius:7px;background:#0c1424;color:#eaf1ff;font:700 .72rem Inter,sans-serif;letter-spacing:.13em;cursor:pointer}
+.menu-toggle:hover,.menu-toggle[aria-expanded="true"]{border-color:rgba(89,143,255,.75);background:#10254a}
+.menu-toggle-icon{display:grid;gap:5px;width:18px}.menu-toggle-icon i{height:2px;background:#8db9ff;display:block;transition:transform .3s ease}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon i:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded="true"] .menu-toggle-icon i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.site-menu{position:absolute;top:calc(100% + 9px);right:0;width:min(460px,calc(100vw - 30px));padding:24px;border:1px solid rgba(89,143,255,.34);border-radius:14px;background:linear-gradient(145deg,rgba(15,27,48,.98),rgba(5,9,17,.98));box-shadow:0 24px 70px rgba(0,0,0,.5),0 0 32px rgba(23,107,255,.12);transform-origin:top right;animation:menuMorph .32s cubic-bezier(.2,.8,.2,1) both;backdrop-filter:blur(18px)}
+.site-menu[hidden]{display:none}
+@keyframes menuMorph{from{opacity:0;transform:translateY(-9px) scale(.96);clip-path:inset(0 0 90% 0 round 14px)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0 round 14px)}}
+.menu-intro{display:grid;gap:5px;padding-bottom:17px;border-bottom:1px solid var(--line)}.menu-intro span,.service-index{font-size:.65rem;letter-spacing:.16em;color:#83b2ff;font-weight:800}.menu-intro strong{font:500 1.45rem Oswald,sans-serif;text-transform:uppercase}
+.menu-links{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:15px 0}.menu-links a{display:flex;align-items:center;gap:10px;padding:11px 9px;border-radius:6px;color:#d9e4f7;text-decoration:none;font-size:.83rem;transition:background .2s,transform .2s,color .2s}.menu-links a span{font:600 .68rem Oswald,sans-serif;color:#6f9fff}.menu-links a:hover,.menu-links a:focus-visible{background:rgba(57,133,255,.13);color:white;transform:translateX(4px)}
+.menu-cta{display:block;padding:13px 15px;border-radius:6px;background:linear-gradient(100deg,#176bff,#3985ff);font-size:.72rem;font-weight:800;letter-spacing:.04em;text-align:center;text-decoration:none}
+.major{overflow:visible}.major:not(:first-child)::before{content:"";position:absolute;z-index:2;top:-30px;left:0;right:0;height:60px;border-radius:50% 50% 0 0/100% 100% 0 0;background:radial-gradient(ellipse at 50% 100%,rgba(57,133,255,.16),transparent 70%);filter:blur(15px);pointer-events:none}
+.coaching-bento{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}
+.bento-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:205px;padding:23px;border:1px solid rgba(89,143,255,.2);border-radius:10px;background:linear-gradient(145deg,#101a2d,#080d17);overflow:hidden;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.bento-card:first-child{grid-row:span 2;min-height:100%}.bento-card:hover{transform:translateY(-4px);border-color:rgba(89,143,255,.58);box-shadow:0 16px 34px rgba(0,0,0,.22)}
+.bento-card h3{font:700 .94rem Inter,sans-serif;letter-spacing:.02em;color:#e8efff;margin-bottom:9px}.bento-card p{font-size:.86rem;color:#aab8ce;max-width:520px}
+.bento-visual{display:grid;place-items:center;width:47px;height:47px;border:1px solid rgba(89,143,255,.35);border-radius:12px;background:rgba(23,107,255,.1);color:#8db9ff;font:500 1.55rem Oswald,sans-serif;transition:transform .35s ease,background .35s ease,box-shadow .35s ease}
+.bento-card:hover .bento-visual{transform:translate(4px,-3px) rotate(5deg);background:rgba(23,107,255,.2);box-shadow:0 0 22px rgba(57,133,255,.18)}
+.service-panels{display:grid;gap:13px;margin:0 0 24px}
+.service-panel{position:relative;display:grid;grid-template-columns:125px 1fr 58px;align-items:center;gap:18px;min-height:158px;padding:24px 28px;border:1px solid rgba(255,255,255,.12);border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.22);transition:transform .35s ease,filter .35s ease}
+.service-panel-one{background:linear-gradient(110deg,#123a77,#0d1d36 78%);transform:translateX(-8px)}
+.service-panel-two{background:linear-gradient(110deg,#102b50,#13213a 78%);transform:translateX(8px)}
+.service-panel-three{background:linear-gradient(110deg,#17365e,#0b172b 78%);transform:translateX(-4px)}
+.service-panel:hover{transform:translateX(0) translateY(-3px);filter:brightness(1.12)}
+.service-panel h3{font-size:clamp(1.2rem,2.5vw,1.75rem);margin-bottom:8px}.service-panel p{max-width:660px;color:#d1def1;font-size:.9rem}
+.service-mark{display:grid;place-items:center;width:48px;height:48px;border:1px solid rgba(255,255,255,.28);border-radius:50%;color:#c5dcff;font-size:1.5rem}
+.coaching-conversation{padding:25px 28px}
+#how-it-works .steps-grid{display:block;position:relative;padding-bottom:34vh}
+#how-it-works .step{position:sticky;top:92px;min-height:190px;margin-bottom:16px;box-shadow:0 16px 38px rgba(0,0,0,.32)}
+#how-it-works .step:nth-child(2){top:108px;margin-left:2%}
+#how-it-works .step:nth-child(3){top:124px;margin-left:4%}
+#how-it-works .step:nth-child(4){top:140px;margin-left:6%}
+#how-it-works .step:nth-child(1){background:linear-gradient(120deg,#10254a,#0b1425)}
+#how-it-works .step:nth-child(2){background:linear-gradient(120deg,#10213c,#0b1425)}
+#how-it-works .step:nth-child(3){background:linear-gradient(120deg,#13223b,#0b1425)}
+#how-it-works .step:nth-child(4){background:linear-gradient(120deg,#172641,#0b1425)}
+footer{position:sticky;bottom:0;z-index:0;background:linear-gradient(145deg,#0d1728,#05070d);border-top:1px solid rgba(89,143,255,.28);box-shadow:0 -18px 50px rgba(0,0,0,.35)}
+main{position:relative;z-index:1;background:var(--bg)}
+@media(max-width:650px){.site-menu{right:0;padding:18px}.menu-links{grid-template-columns:1fr 1fr;gap:2px}.menu-links a{font-size:.76rem;padding:10px 5px}.coaching-bento{grid-template-columns:1fr}.bento-card:first-child{grid-row:auto;min-height:190px}.bento-card{min-height:160px;padding:19px}.service-panel{grid-template-columns:1fr 42px;gap:10px;padding:20px;min-height:145px}.service-index{grid-column:1/-1}.service-mark{width:38px;height:38px}.service-panel-one,.service-panel-two,.service-panel-three{transform:none}#how-it-works .steps-grid{padding-bottom:18vh}#how-it-works .step{top:76px;min-height:160px;margin-left:0!important;margin-bottom:12px}#how-it-works .step:nth-child(2){top:88px}#how-it-works .step:nth-child(3){top:100px}#how-it-works .step:nth-child(4){top:112px}footer{position:relative;bottom:auto}main{z-index:auto}}
+@media(prefers-reduced-motion:reduce){.site-menu{animation:none}.menu-links a,.bento-card,.bento-visual,.service-panel{transition:none}.service-panel{transform:none!important}#how-it-works .step{position:relative;top:auto!important}}
+
 </style>
 <script src="/currency.js" defer></script>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="/" aria-label="Calishred home"><img src="images/logo.webp" alt="Calishred logo"><span>CALISHRED</span></a>
-
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-toggle-label">EXPLORE</span><span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span></button>
+<nav class="site-menu" id="site-menu" aria-label="Main navigation" hidden>
+<div class="menu-intro"><span>CALISHRED FITNESS</span><strong>Make your next move count.</strong></div>
+<div class="menu-links">
+<a href="#challenges"><span>01</span> The challenge</a><a href="#transformation"><span>02</span> The change</a><a href="#programme"><span>03</span> Coaching</a><a href="#how-it-works"><span>04</span> How it works</a><a href="#results"><span>05</span> Client results</a><a href="#faq"><span>06</span> FAQs</a>
+</div>
+<a class="menu-cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">BOOK YOUR FREE FITNESS STRATEGY CALL ↗</a>
+</nav>
 </div></header>
 <a class="btn floating-cta" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">Book Your Free Fitness Strategy Call ↗</a>
 <main>
@@ -261,11 +312,13 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="outcome-grid"><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1772450014557-6830b289e354?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Man strength training with weights"><div class="tile-copy"><h3>Look Better</h3><p>Reduce belly fat, manage your weight and build a stronger, fitter physique.</p></div></article><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1708437888590-9eed085a4b19?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Man enjoying an active outdoor routine"><div class="tile-copy"><h3>Be Healthier</h3><p>Improve your fitness and work towards better metabolic health through sustainable lifestyle changes.</p></div></article><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1775750199994-3556aec4c83d?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Man improving mobility with a back stretch"><div class="tile-copy"><h3>Feel Better</h3><p>Build strength, improve stamina and move more comfortably through everyday life.</p></div></article><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1708437888590-9eed085a4b19?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Active professional building a healthier routine"><div class="tile-copy"><h3>Stay Consistent</h3><p>Develop habits and a fitness routine that you can maintain alongside your professional commitments.</p></div></article></div></div></section>
 
 <section class="major" id="programme"><div class="wrap"><div class="section-intro"><p class="section-label">Introducing the coaching solution</p><h2>FITNESS COACHING THAT FITS YOUR LIFE. <span class="accent">AND KEEPS YOU MOVING FORWARD.</span></h2><p>Your fitness journey doesn't have to be complicated. With Calishred, you get a personalised coaching approach built around your goals, current fitness level and daily schedule.</p></div>
-<div class="approach-main feature-overview"><div class="coaching-copy">
-<p>Stop wondering what to do every time you train. Your <em>customised workout plan</em> is built around your fitness level, available equipment and schedule, with <em>exercise demonstration videos</em> to help you understand how to perform each movement. Whether you train at home or in a gym, you'll know what to do and how to progress.</p>
-<p>Take the guesswork out of eating well. Your <em>customised nutrition blueprint</em> gives you practical guidance that works with your food preferences and everyday routine—without demanding drastic changes or an unrealistic diet. Learn how to make better choices and build habits you can maintain even when work gets busy.</p>
-<p>Keep everything organised with your <em>premium coaching app</em>, where you can follow your plan, log workouts, track habits and progress, and stay connected with your coach. With <em>regular WhatsApp support</em>, you have someone to turn to when questions come up or you need help getting back on track.</p>
-<p>You're not left to manage consistency on your own. Through <em>daily proactive check-ins</em> and <em>weekly progress check-ins</em>, your coach follows your activity, notices when updates or workouts are missed and helps you stay accountable. Your <em>weekly consultation calls</em> give you time to review progress, discuss doubts, work through challenges, ask about nutrition or exercise technique, and decide what needs adjusting as you improve.</p>
+<div class="approach-main feature-overview">
+<div class="coaching-bento">
+<article class="bento-card bento-workout"><span class="bento-visual" aria-hidden="true">↗</span><div><h3>PERSONALISED WORKOUT PLAN</h3><p>Training built around your fitness level, available equipment and schedule, with exercise demonstration videos and a clear progression path.</p></div></article>
+<article class="bento-card bento-nutrition"><span class="bento-visual" aria-hidden="true">◒</span><div><h3>PRACTICAL NUTRITION GUIDANCE</h3><p>A customised nutrition blueprint shaped around your food preferences and everyday routine—not drastic changes or unrealistic diets.</p></div></article>
+<article class="bento-card bento-app"><span class="bento-visual" aria-hidden="true">▦</span><div><h3>COACHING APP &amp; SUPPORT</h3><p>Keep your plan, workout logs, habits and progress organised, with regular WhatsApp support when questions come up.</p></div></article>
+<article class="bento-card bento-accountability"><span class="bento-visual" aria-hidden="true">◎</span><div><h3>CHECK-INS &amp; CONSULTATION CALLS</h3><p>Daily proactive and weekly progress check-ins, plus weekly calls to review progress, solve challenges and adjust your approach.</p></div></article>
+</div>
 <p class="statement">You don't need to be fit before you start. You need a clear plan, practical guidance and a system that helps you stay consistent. Start where you are and build from there.</p></div>
 <div class="actions" style="margin-top:24px"><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">BOOK YOUR FREE FITNESS STRATEGY CALL <span aria-hidden="true">↗</span></a></div></div></div></section>
 
@@ -284,7 +337,12 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="slide-shell"><div class="slide-inner"><div class="coach-grid"><div class="coach-photo"><img src="images/pranav.webp" alt="Pranav, founder and head coach at Calishred"></div><div class="copy"><div class="issa-credentials"><img class="issa-seal" src="Cert_Logo_new.webp" alt="ISSA Certified badge"><div class="issa-credentials-copy"><p class="issa-kicker">ISSA CERTIFIED</p><ul><li>Certified Personal Trainer</li><li>Nutritionist</li><li>Exercise Therapy Specialist</li><li>Fitness Coach</li></ul></div></div></div></div></div></div></div></div></section>
 
 <section class="major" id="coaching-options"><div class="wrap"><div class="section-intro"><p class="section-label">Coaching options</p><h2>FIND THE <span class="accent">RIGHT SUPPORT FOR YOU.</span></h2><p>Your goals, schedule and the level of guidance you need are individual. We'll talk through your situation, explain how coaching works and help you understand the support options that may suit you best.</p></div>
-<div class="approach-main"><h3>LET'S START WITH A CONVERSATION.</h3><p>There's no need to choose a package or make a payment before speaking with us. Book your free fitness strategy call, tell us what you'd like to change and get a clearer picture of the next steps. If Calishred is the right fit, we'll help you decide how to move forward.</p><div class="actions" style="margin-top:22px"><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">BOOK YOUR FREE FITNESS STRATEGY CALL <span aria-hidden="true">↗</span></a></div><p class="micro">A no-obligation conversation about your fitness goals and how coaching can help.</p></div></div></section>
+<div class="service-panels">
+<article class="service-panel service-panel-one"><span class="service-index">01 / TRAIN</span><div><h3>BUILD A STRONGER BODY.</h3><p>Personalised training for your current fitness level, equipment and schedule—at home or in the gym.</p></div><span class="service-mark" aria-hidden="true">↗</span></article>
+<article class="service-panel service-panel-two"><span class="service-index">02 / NOURISH</span><div><h3>MAKE NUTRITION PRACTICAL.</h3><p>Simple, individual nutrition guidance that works with your food preferences, routine and real-life commitments.</p></div><span class="service-mark" aria-hidden="true">◒</span></article>
+<article class="service-panel service-panel-three"><span class="service-index">03 / PROGRESS</span><div><h3>STAY ACCOUNTABLE.</h3><p>Coaching support, check-ins and progress reviews to help you stay consistent and adapt as you improve.</p></div><span class="service-mark" aria-hidden="true">◎</span></article>
+</div>
+<div class="approach-main coaching-conversation"><h3>LET'S START WITH A CONVERSATION.</h3><p>There's no need to choose a package or make a payment before speaking with us. Book your free fitness strategy call, tell us what you'd like to change and get a clearer picture of the next steps. If Calishred is the right fit, we'll help you decide how to move forward.</p><div class="actions" style="margin-top:22px"><a class="btn" href="https://tidycal.com/calishredpt/discovery" target="_blank" rel="noopener noreferrer">BOOK YOUR FREE FITNESS STRATEGY CALL <span aria-hidden="true">↗</span></a></div><p class="micro">A no-obligation conversation about your fitness goals and how coaching can help.</p></div></div></section>
 
 <section class="major" id="results"><div class="wrap"><div class="section-intro"><p class="section-label">Testimonials and client results</p><h2>REAL PEOPLE. <span class="accent">REAL PROGRESS.</span></h2><p>Different starting points. Different goals. One consistent principle: a structured plan, applied with commitment.</p></div>
 <div class="trans-grid">
@@ -365,4 +423,16 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 })();
 </script>
 
+<script>
+/* Morphing navigation menu with keyboard, outside-click and escape handling. */
+(function(){
+ var toggle=document.querySelector('.menu-toggle'),menu=document.getElementById('site-menu');
+ if(!toggle||!menu)return;
+ function close(){toggle.setAttribute('aria-expanded','false');menu.hidden=true;}
+ toggle.addEventListener('click',function(){var open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));menu.hidden=!open;});
+ menu.querySelectorAll('a[href^="#"]').forEach(function(link){link.addEventListener('click',close);});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();toggle.focus();}});
+ document.addEventListener('click',function(e){if(!menu.contains(e.target)&&!toggle.contains(e.target))close();});
+})();
+</script>
 </body></html>
