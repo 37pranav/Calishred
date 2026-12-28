@@ -289,6 +289,33 @@ main{position:relative;z-index:1;background:var(--bg)}
 @keyframes sectionEdgeDraw{0%{transform:scaleX(0);opacity:0}20%{opacity:1}100%{transform:scaleX(1);opacity:.75}}
 @media(prefers-reduced-motion:reduce){.major:after,.major>.wrap:before{display:none!important;animation:none!important}.major .section-intro h2{transform:none;filter:none;opacity:1;clip-path:none;transition:none}}
 
+
+/* Desktop floating CTA: refined premium treatment */
+@media(min-width:651px){
+  .floating-cta{
+    width:clamp(360px,32vw,480px);
+    height:68px;
+    min-height:68px;
+    padding:0 30px;
+    border-radius:12px;
+    background:linear-gradient(118deg,#102b57 0%,#176bff 52%,#214f9b 100%);
+    border:1px solid rgba(151,194,255,.48);
+    color:#fff;
+    font-size:.84rem;
+    font-weight:800;
+    letter-spacing:.065em;
+    text-transform:uppercase;
+    box-shadow:0 14px 36px rgba(0,0,0,.42),0 5px 18px rgba(23,107,255,.24),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(0,0,0,.2);
+    text-shadow:0 1px 2px rgba(0,0,0,.22);
+  }
+  .floating-cta:hover{
+    background:linear-gradient(118deg,#15396f 0%,#2878ff 52%,#2d60b4 100%);
+    border-color:rgba(190,216,255,.72);
+    box-shadow:0 18px 42px rgba(0,0,0,.46),0 7px 24px rgba(23,107,255,.32),inset 0 1px 0 rgba(255,255,255,.27);
+    transform:translateX(-50%) translateY(-3px);
+  }
+}
+
 </style>
 <script src="/currency.js" defer></script>
 </head>
