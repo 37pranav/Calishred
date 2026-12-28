@@ -275,6 +275,20 @@ main{position:relative;z-index:1;background:var(--bg)}
 @media(max-width:650px){.site-menu{right:0;padding:18px}.menu-links{grid-template-columns:1fr 1fr;gap:2px}.menu-links a{font-size:.76rem;padding:10px 5px}.coaching-bento{grid-template-columns:1fr}.bento-card:first-child{grid-row:auto;min-height:190px}.bento-card{min-height:160px;padding:19px}.service-panel{grid-template-columns:1fr 42px;gap:10px;padding:20px;min-height:145px}.service-index{grid-column:1/-1}.service-mark{width:38px;height:38px}.service-panel-one,.service-panel-two,.service-panel-three{transform:none}#how-it-works .steps-grid{padding-bottom:18vh}#how-it-works .step{top:76px;min-height:160px;margin-left:0!important;margin-bottom:12px}#how-it-works .step:nth-child(2){top:88px}#how-it-works .step:nth-child(3){top:100px}#how-it-works .step:nth-child(4){top:112px}footer{position:relative;bottom:auto}main{z-index:auto}}
 @media(prefers-reduced-motion:reduce){.site-menu{animation:none}.menu-links a,.bento-card,.bento-visual,.service-panel{transition:none}.service-panel{transform:none!important}#how-it-works .step{position:relative;top:auto!important}}
 
+
+/* Premium section-to-section scroll transitions */
+.major{position:relative;isolation:isolate}
+.major>.wrap{position:relative;z-index:1}
+.major:after{content:"";position:absolute;z-index:0;inset:0;pointer-events:none;opacity:0;background:linear-gradient(108deg,transparent 0%,rgba(57,133,255,.055) 42%,rgba(57,133,255,.12) 50%,transparent 61%);transform:translateX(-105%)}
+.major>.wrap:before{content:"";position:absolute;z-index:2;top:0;left:0;width:100%;height:1px;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,rgba(57,133,255,0),#3985ff 22%,#8db9ff 50%,rgba(57,133,255,0));box-shadow:0 0 14px rgba(57,133,255,.42);pointer-events:none}
+.major .section-intro h2{transform:translate3d(0,18px,0);filter:blur(5px);opacity:.35;clip-path:inset(0 0 100% 0);transition:transform .85s cubic-bezier(.16,1,.3,1),filter .85s ease,opacity .7s ease,clip-path .9s cubic-bezier(.16,1,.3,1)}
+.major.premium-entered:after{animation:sectionLightSweep 1.35s cubic-bezier(.2,.65,.25,1) both}
+.major.premium-entered>.wrap:before{animation:sectionEdgeDraw 1.05s cubic-bezier(.2,.7,.2,1) .12s both}
+.major.premium-entered .section-intro h2{transform:none;filter:blur(0);opacity:1;clip-path:inset(0 0 0 0)}
+@keyframes sectionLightSweep{0%{opacity:0;transform:translateX(-105%)}18%{opacity:1}100%{opacity:0;transform:translateX(105%)}}
+@keyframes sectionEdgeDraw{0%{transform:scaleX(0);opacity:0}20%{opacity:1}100%{transform:scaleX(1);opacity:.75}}
+@media(prefers-reduced-motion:reduce){.major:after,.major>.wrap:before{display:none!important;animation:none!important}.major .section-intro h2{transform:none;filter:none;opacity:1;clip-path:none;transition:none}}
+
 </style>
 <script src="/currency.js" defer></script>
 </head>
@@ -435,4 +449,23 @@ main{position:relative;z-index:1;background:var(--bg)}
  document.addEventListener('click',function(e){if(!menu.contains(e.target)&&!toggle.contains(e.target))close();});
 })();
 </script>
+
+<script>
+/* One-time section entrance choreography; respects reduced-motion preferences. */
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sections=Array.from(document.querySelectorAll('main .major'));
+  if(reduce||!('IntersectionObserver' in window)){sections.forEach(function(section){section.classList.add('premium-entered');});return;}
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('premium-entered');
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:.16,rootMargin:'0px 0px -8% 0px'});
+  sections.forEach(function(section){observer.observe(section);});
+})();
+</script>
+
 </body></html>
