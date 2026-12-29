@@ -223,25 +223,26 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 #challenges .section-intro{max-width:1000px;margin:0 auto 38px;text-align:center}
 #challenges .section-intro .section-label{justify-content:center}
 #challenges .section-intro .section-label:before{display:none}
-#challenges .section-intro h2{max-width:1000px;margin:0 auto 18px;text-align:center;font-size:clamp(2.05rem,5.1vw,4.15rem);line-height:1.08;letter-spacing:.015em;text-wrap:balance}
+#challenges .section-intro h2{max-width:1000px;margin:0 auto 18px;text-align:center;font-size:clamp(2.35rem,6vw,5rem);line-height:1.02;letter-spacing:.015em;text-wrap:balance}
 #challenges .challenge-career{display:block;color:#3985ff}
 #challenges .challenge-health{display:block;color:#f5f7fb}
 #challenges .section-intro p:last-child{max-width:760px;margin:0 auto;text-align:center}
 #challenges .outcome-grid{gap:18px}
-#challenges .tile{grid-template-columns:88px minmax(0,1fr);gap:18px;min-height:132px;padding:20px}
-#challenges .tile-thumb{width:88px;height:88px}
-#challenges .tile-copy{text-align:center}
-#challenges .tile h3{font-size:clamp(1.02rem,1.45vw,1.22rem);line-height:1.25;margin:0 0 9px}
-#challenges .tile p{font-size:.92rem;line-height:1.55;margin:0}
+#challenges .tile{position:relative;display:flex;align-items:flex-end;min-height:245px;padding:24px;overflow:hidden;border:1px solid rgba(89,143,255,.28);background:#0b1424}
+#challenges .tile-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;filter:saturate(.78);transition:transform .45s ease,opacity .3s ease}
+#challenges .tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.18) 0%,rgba(5,7,13,.68) 52%,rgba(5,7,13,.96) 100%);pointer-events:none}
+#challenges .tile:hover .tile-thumb{transform:scale(1.045);opacity:.38}
+#challenges .tile-copy{position:relative;z-index:1;width:100%;text-align:left}
+#challenges .tile h3{font-size:clamp(1.45rem,2vw,1.9rem);line-height:1.12;letter-spacing:.015em;margin:0 0 9px;text-wrap:balance}
+#challenges .tile p{font-size:.82rem;line-height:1.5;margin:0;color:#c0cada;max-width:35ch}
 .floating-cta{background:rgba(25,105,235,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:rgba(255,255,255,.2)}
 @media(max-width:650px){
  #challenges .section-intro{margin-bottom:28px}
- #challenges .section-intro h2{font-size:clamp(1.85rem,8vw,2.65rem)}
+ #challenges .section-intro h2{font-size:clamp(2.15rem,9vw,3.2rem)}
  #challenges .outcome-grid{gap:12px}
- #challenges .tile{grid-template-columns:68px minmax(0,1fr);gap:12px;min-height:112px;padding:13px}
- #challenges .tile-thumb{width:68px;height:68px}
- #challenges .tile h3{font-size:1rem}
- #challenges .tile p{font-size:.82rem}
+ #challenges .tile{min-height:210px;padding:18px}
+ #challenges .tile h3{font-size:clamp(1.35rem,5.2vw,1.65rem)}
+ #challenges .tile p{font-size:.78rem;line-height:1.45}
 }
 
 /* Conversion-focused motion: subtle, fast, and accessible */
@@ -355,10 +356,10 @@ main{position:relative;z-index:1;background:var(--bg)}
 <main>
 <section class="major" id="challenges"><div class="wrap"><div class="section-intro"><h2><span class="challenge-career">YOUR CAREER IS MOVING FORWARD.</span> <span class="challenge-health">IS YOUR HEALTH KEEPING UP?</span></h2><p>Long working hours, desk-based routines and demanding schedules can gradually affect your fitness. You may know you need to make a change, but finding the time, structure and energy to begin can feel difficult.</p></div>
 <div class="outcome-grid">
-<article class="tile"><img class="tile-thumb" src="images/challenge-belly-fat.webp" alt="Man and woman examining their waistlines in mirrors"><div class="tile-copy"><h3>Growing Belly Fat &amp; Weight Gain</h3><p>Your clothes feel tighter, your waistline is increasing and getting back in shape feels increasingly difficult.</p></div></article>
-<article class="tile"><img class="tile-thumb" src="images/challenge-low-energy.webp" alt="Tired professional resting at his desk"><div class="tile-copy"><h3>Declining Energy &amp; Stamina</h3><p>You feel tired more often and don't have the same energy for work, family or everyday activities.</p></div></article>
-<article class="tile"><img class="tile-thumb" src="images/challenge-back-knee-pain.webp" alt="Separate scenes of lower-back pain and knee pain"><div class="tile-copy"><h3>Reduced Mobility &amp; Discomfort</h3><p>Long hours of sitting and reduced activity may contribute to stiffness or knee and lower-back discomfort.</p></div></article>
-<article class="tile"><img class="tile-thumb" src="images/challenge-health-concerns.webp" alt="Blood pressure and glucose monitors with a health check report"><div class="tile-copy"><h3>Growing Health Concerns</h3><p>Perhaps your blood sugar is creeping up, you've been diagnosed with fatty liver or your latest health check-up has raised concerns.</p></div></article></div>
+<article class="tile"><img class="tile-thumb" src="images/challenge-belly-fat.webp" alt="Man and woman examining their waistlines in mirrors"><div class="tile-copy"><h3>Growing Belly Fat &amp; Weight Gain?</h3><p>Your clothes feel tighter, your waistline is increasing and getting back in shape feels increasingly difficult.</p></div></article>
+<article class="tile"><img class="tile-thumb" src="images/challenge-low-energy.webp" alt="Tired professional resting at his desk"><div class="tile-copy"><h3>Declining Energy &amp; Stamina?</h3><p>You feel tired more often and don't have the same energy for work, family or everyday activities.</p></div></article>
+<article class="tile"><img class="tile-thumb" src="images/challenge-back-knee-pain.webp" alt="Separate scenes of lower-back pain and knee pain"><div class="tile-copy"><h3>Reduced Mobility &amp; Discomfort?</h3><p>Long hours of sitting and reduced activity may contribute to stiffness or knee and lower-back discomfort.</p></div></article>
+<article class="tile"><img class="tile-thumb" src="images/challenge-health-concerns.webp" alt="Blood pressure and glucose monitors with a health check report"><div class="tile-copy"><h3>Growing Health Concerns?</h3><p>Perhaps your blood sugar is creeping up, you've been diagnosed with fatty liver or your latest health check-up has raised concerns.</p></div></article></div>
 <p class="statement">You don't need another complicated fitness routine. You need a structured approach that works with your lifestyle.</p></div></section>
 
 <section class="home-hero" aria-labelledby="home-hero-title"><div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div><div class="hero-content wrap">
