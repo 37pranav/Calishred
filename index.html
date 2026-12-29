@@ -229,20 +229,20 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 #challenges .section-intro p:last-child{max-width:760px;margin:0 auto;text-align:center}
 #challenges .outcome-grid{gap:18px}
 #challenges .tile{position:relative;display:flex;align-items:flex-end;min-height:245px;padding:24px;overflow:hidden;border:1px solid rgba(89,143,255,.28);background:#0b1424}
-#challenges .tile-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38;filter:saturate(.86);transition:transform .45s ease,opacity .3s ease}
-#challenges .tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.10) 0%,rgba(5,7,13,.55) 52%,rgba(5,7,13,.90) 100%);pointer-events:none}
-#challenges .tile:hover .tile-thumb{transform:scale(1.045);opacity:.48}
+#challenges .tile-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.66;filter:saturate(1);transition:transform .45s ease,opacity .3s ease}
+#challenges .tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.02) 0%,rgba(5,7,13,.20) 48%,rgba(5,7,13,.72) 100%);pointer-events:none}
+#challenges .tile:hover .tile-thumb{transform:scale(1.045);opacity:.76}
 #challenges .tile-copy{position:relative;z-index:1;width:100%;text-align:left}
-#challenges .tile h3{font-size:clamp(1.45rem,2vw,1.9rem);line-height:1.12;letter-spacing:.015em;margin:0 0 9px;text-wrap:balance}
-#challenges .tile p{font-size:.82rem;line-height:1.5;margin:0;color:#c0cada;max-width:35ch}
+#challenges .tile h3{font-size:clamp(1.2rem,1.7vw,1.55rem);line-height:1.12;letter-spacing:.015em;margin:0 0 7px;text-wrap:balance;text-shadow:0 2px 10px rgba(0,0,0,.65)}
+#challenges .tile p{font-size:.76rem;line-height:1.45;margin:0;color:#e0e6f0;max-width:35ch;text-shadow:0 1px 7px rgba(0,0,0,.8)}
 .floating-cta{background:rgba(25,105,235,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:rgba(255,255,255,.2)}
 @media(max-width:650px){
  #challenges .section-intro{margin-bottom:28px}
  #challenges .section-intro h2{font-size:clamp(2.15rem,9vw,3.2rem)}
  #challenges .outcome-grid{gap:12px}
  #challenges .tile{min-height:210px;padding:18px}
- #challenges .tile h3{font-size:clamp(1.35rem,5.2vw,1.65rem)}
- #challenges .tile p{font-size:.78rem;line-height:1.45}
+ #challenges .tile h3{font-size:clamp(1.15rem,4.5vw,1.4rem)}
+ #challenges .tile p{font-size:.74rem;line-height:1.4}
 }
 
 /* Conversion-focused motion: subtle, fast, and accessible */
