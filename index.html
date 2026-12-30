@@ -344,6 +344,14 @@ main{position:relative;z-index:1;background:var(--bg)}
   }
 }
 
+
+/* Outcome cards use complete approved poster artwork, including embedded copy. */
+#transformation .outcome-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+#transformation .tile{display:block;min-width:0;padding:0;overflow:hidden;border:1px solid rgba(89,143,255,.28);border-radius:10px;background:#06142b;box-shadow:0 10px 28px rgba(0,0,0,.22)}
+#transformation .tile-thumb{display:block;position:static;width:100%;height:auto;aspect-ratio:1122/1402;object-fit:cover;border:0;border-radius:0;opacity:1;filter:none}
+#transformation .tile-copy{display:none}
+@media(max-width:900px){#transformation .outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:480px){#transformation .outcome-grid{gap:10px}}
 </style>
 <script src="/currency.js" defer></script>
 </head>
@@ -384,7 +392,7 @@ main{position:relative;z-index:1;background:var(--bg)}
 <div class="sociablekit-reviews" style="width:100%; min-height:360px;"><div class="sk-ww-google-reviews" data-embed-id="25737830"></div></div></div></section>
 
 <section class="major" id="transformation"><div class="wrap"><div class="section-intro"><h2>IMAGINE FEELING FITTER, HEALTHIER <span class="accent">AND MORE CONFIDENT AGAIN.</span></h2><p>Build progress that reaches beyond the weighing scale and supports the way you look, feel and move every day.</p></div>
-<div class="outcome-grid"><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1772450014557-6830b289e354?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Man strength training with weights"><div class="tile-copy"><h3>Look Better</h3><p>Reduce belly fat, manage your weight and build a stronger, fitter physique.</p></div></article><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1708437888590-9eed085a4b19?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Man enjoying an active outdoor routine"><div class="tile-copy"><h3>Be Healthier</h3><p>Improve your fitness and work towards better metabolic health through sustainable lifestyle changes.</p></div></article><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1775750199994-3556aec4c83d?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Man improving mobility with a back stretch"><div class="tile-copy"><h3>Feel Better</h3><p>Build strength, improve stamina and move more comfortably through everyday life.</p></div></article><article class="tile"><img class="tile-thumb" src="https://images.unsplash.com/photo-1708437888590-9eed085a4b19?auto=format&amp;fit=crop&amp;w=240&amp;q=75" alt="Active professional building a healthier routine"><div class="tile-copy"><h3>Stay Consistent</h3><p>Develop habits and a fitness routine that you can maintain alongside your professional commitments.</p></div></article></div></div></section>
+<div class="outcome-grid"><article class="tile"><img class="tile-thumb" src="look-better.webp" alt="Look Better: Build a leaner, stronger and more athletic physique"></article><article class="tile"><img class="tile-thumb" src="be-healthier.webp" alt="Be Healthier: Improve your fitness and work towards better metabolic health through sustainable lifestyle changes"></article><article class="tile"><img class="tile-thumb" src="feel-better.webp" alt="Feel Better: Support better mood, reduce stress and feel more energetic"></article><article class="tile"><img class="tile-thumb" src="stay-consistent.webp" alt="Stay Consistent: Build habits and a fitness routine you can maintain alongside professional commitments"></article></div></div></section>
 
 <section class="major" id="programme"><div class="wrap"><div class="section-intro"><h2>FITNESS COACHING THAT FITS YOUR LIFE. <span class="accent">AND KEEPS YOU MOVING FORWARD.</span></h2><p>Your fitness journey doesn't have to be complicated. With Calishred, you get a personalised coaching approach built around your goals, current fitness level and daily schedule.</p></div>
 <div class="approach-main feature-overview">
